@@ -1,0 +1,1903 @@
+flight_id,airline,source,destination,price,duration,rating,departure,layovers
+FW00001,Air India Express,Delhi,Mumbai,10200,2.06,4.0,01:40,0
+FW00002,SpiceJet,Delhi,Mumbai,8900,2.25,3.6,17:45,0
+FW00003,SpiceJet,Delhi,Mumbai,7250,2.0,3.7,22:30,0
+FW00004,Akasa Air,Delhi,Mumbai,7800,2.12,4.4,06:20,0
+FW00005,Air India Express,Delhi,Mumbai,10000,2.3,3.6,23:20,0
+FW00006,IndiGo,Delhi,Bengaluru,9600,2.86,3.7,11:30,0
+FW00007,Air India,Delhi,Bengaluru,10400,2.67,4.5,20:15,0
+FW00008,Air India,Delhi,Bengaluru,9000,2.8,4.4,13:20,0
+FW00009,IndiGo,Delhi,Bengaluru,8700,3.09,3.8,23:15,0
+FW00010,Air India Express,Delhi,Bengaluru,8200,2.72,3.7,14:15,0
+FW00011,Air India,Delhi,Hyderabad,9150,2.42,4.5,16:30,0
+FW00012,IndiGo,Delhi,Hyderabad,9000,2.47,3.9,11:10,0
+FW00013,Akasa Air,Delhi,Hyderabad,10950,2.15,4.4,16:30,0
+FW00014,Air India Express,Delhi,Hyderabad,8000,2.14,4.4,14:00,0
+FW00015,Akasa Air,Delhi,Hyderabad,9850,2.13,3.9,00:40,0
+FW00016,Air India,Delhi,Chennai,11750,5.86,3.9,19:15,1
+FW00017,Air India Express,Delhi,Chennai,12400,5.25,4.2,15:50,1
+FW00018,Air India Express,Delhi,Chennai,10900,2.95,3.9,11:15,0
+FW00019,Air India,Delhi,Chennai,11800,3.05,4.4,08:30,0
+FW00020,SpiceJet,Delhi,Chennai,10200,3.24,4.2,10:40,0
+FW00021,SpiceJet,Delhi,Kolkata,8450,5.05,3.6,02:00,1
+FW00022,SpiceJet,Delhi,Kolkata,9650,5.34,3.8,22:20,1
+FW00023,IndiGo,Delhi,Kolkata,7900,2.34,3.8,09:00,0
+FW00024,Akasa Air,Delhi,Kolkata,11250,5.22,4.6,23:50,1
+FW00025,IndiGo,Delhi,Kolkata,8150,2.33,3.9,13:30,0
+FW00026,Air India Express,Delhi,Pune,8150,5.14,4.0,00:50,1
+FW00027,SpiceJet,Delhi,Pune,8100,2.09,3.9,12:40,0
+FW00028,SpiceJet,Delhi,Pune,6650,4.98,3.5,18:45,1
+FW00029,Akasa Air,Delhi,Pune,9750,2.14,4.5,01:50,0
+FW00030,Air India,Delhi,Pune,10550,2.17,4.6,07:30,0
+FW00031,IndiGo,Delhi,Ahmedabad,5300,1.63,4.1,13:45,0
+FW00032,Akasa Air,Delhi,Ahmedabad,7150,1.57,4.3,17:15,0
+FW00033,Akasa Air,Delhi,Ahmedabad,7150,1.62,4.2,01:30,0
+FW00034,Air India,Delhi,Ahmedabad,5950,3.83,4.7,02:40,1
+FW00035,IndiGo,Delhi,Ahmedabad,6050,1.67,4.5,20:10,0
+FW00036,Air India,Delhi,Jaipur,2900,1.0,4.5,12:20,0
+FW00037,SpiceJet,Delhi,Jaipur,3600,1.0,3.5,01:15,0
+FW00038,SpiceJet,Delhi,Jaipur,3850,1.0,4.0,21:15,0
+FW00039,Air India Express,Delhi,Jaipur,3000,1.0,3.9,08:20,0
+FW00040,Air India,Delhi,Jaipur,3150,4.6,4.4,12:10,2
+FW00041,Akasa Air,Delhi,Lucknow,4050,1.15,4.2,23:15,0
+FW00042,SpiceJet,Delhi,Lucknow,3900,1.16,3.6,21:00,0
+FW00043,Air India Express,Delhi,Lucknow,4400,1.16,3.9,04:40,0
+FW00044,Air India Express,Delhi,Lucknow,3900,1.1,3.9,08:50,0
+FW00045,Air India,Delhi,Lucknow,3650,4.18,4.3,05:30,1
+FW00046,IndiGo,Delhi,Kochi,13800,3.17,4.2,10:45,0
+FW00047,Akasa Air,Delhi,Kochi,14050,3.11,4.0,21:45,0
+FW00048,Akasa Air,Delhi,Kochi,11000,3.66,4.0,11:30,0
+FW00049,Akasa Air,Delhi,Kochi,13050,5.49,4.2,09:10,1
+FW00050,SpiceJet,Delhi,Kochi,14200,3.37,3.9,23:15,0
+FW00051,Air India,Delhi,Goa,11150,2.47,4.0,23:40,0
+FW00052,Air India,Delhi,Goa,9500,2.68,4.7,01:40,0
+FW00053,Air India,Delhi,Goa,9050,6.97,4.1,14:10,2
+FW00054,SpiceJet,Delhi,Goa,11350,4.93,4.2,11:30,1
+FW00055,Air India Express,Delhi,Goa,11900,2.7,3.6,20:20,0
+FW00056,Akasa Air,Delhi,Guwahati,7200,2.58,3.8,13:40,0
+FW00057,Akasa Air,Delhi,Guwahati,10850,2.53,4.3,15:50,0
+FW00058,IndiGo,Delhi,Guwahati,11950,2.41,4.0,13:30,0
+FW00059,Air India Express,Delhi,Guwahati,10300,5.42,4.0,06:20,1
+FW00060,SpiceJet,Delhi,Guwahati,9600,2.45,3.7,21:45,0
+FW00061,Akasa Air,Delhi,Varanasi,6000,1.48,4.1,08:00,0
+FW00062,Akasa Air,Delhi,Varanasi,7050,5.94,4.6,06:10,2
+FW00063,Air India,Delhi,Varanasi,6150,3.58,4.7,12:10,1
+FW00064,Air India,Delhi,Varanasi,4750,6.45,4.0,13:30,2
+FW00065,SpiceJet,Delhi,Varanasi,4450,6.18,3.6,22:50,2
+FW00066,Air India,Delhi,Srinagar,4350,1.36,4.1,18:10,0
+FW00067,Air India,Delhi,Srinagar,5650,1.37,4.2,20:10,0
+FW00068,Air India,Delhi,Srinagar,4050,4.5,4.2,02:45,1
+FW00069,SpiceJet,Delhi,Srinagar,5400,1.34,3.5,16:15,0
+FW00070,Air India,Delhi,Srinagar,4700,3.92,4.4,14:15,1
+FW00071,Air India,Delhi,Indore,5450,5.16,4.2,10:20,2
+FW00072,Air India,Delhi,Indore,4650,1.39,4.0,15:10,0
+FW00073,Air India Express,Delhi,Indore,7100,4.15,3.6,12:20,1
+FW00074,SpiceJet,Delhi,Indore,6250,1.44,3.5,11:30,0
+FW00075,SpiceJet,Delhi,Indore,5150,1.44,3.9,08:20,0
+FW00076,SpiceJet,Delhi,Nagpur,5850,4.11,4.1,05:30,1
+FW00077,Akasa Air,Delhi,Nagpur,5550,1.76,4.6,15:20,0
+FW00078,SpiceJet,Delhi,Nagpur,6200,1.71,4.1,15:30,0
+FW00079,SpiceJet,Delhi,Nagpur,5850,1.73,3.4,18:00,0
+FW00080,Air India,Delhi,Nagpur,5950,4.13,4.1,08:40,1
+FW00081,Air India Express,Delhi,Bhubaneswar,6250,5.92,4.2,11:45,2
+FW00082,SpiceJet,Delhi,Bhubaneswar,9250,2.43,4.1,04:10,0
+FW00083,SpiceJet,Delhi,Bhubaneswar,8750,2.37,3.8,15:30,0
+FW00084,Akasa Air,Delhi,Bhubaneswar,7350,2.28,4.3,08:10,0
+FW00085,Air India,Delhi,Bhubaneswar,7600,5.02,4.1,15:40,1
+FW00086,Akasa Air,Delhi,Coimbatore,12950,3.02,4.2,20:30,0
+FW00087,Akasa Air,Delhi,Coimbatore,10350,5.33,3.8,11:00,1
+FW00088,Air India Express,Delhi,Coimbatore,9650,5.39,3.6,08:15,1
+FW00089,Akasa Air,Delhi,Coimbatore,9650,3.25,4.2,23:20,0
+FW00090,Air India,Delhi,Coimbatore,12050,5.82,4.0,16:30,1
+FW00091,IndiGo,Delhi,Chandigarh,3650,1.0,4.5,06:20,0
+FW00092,Air India Express,Delhi,Chandigarh,3550,1.0,3.6,07:20,0
+FW00093,Air India Express,Delhi,Chandigarh,2900,3.94,3.9,21:00,1
+FW00094,IndiGo,Delhi,Chandigarh,4000,1.0,4.4,23:40,0
+FW00095,Air India,Delhi,Chandigarh,3550,3.58,3.9,22:30,1
+FW00096,Air India Express,Mumbai,Delhi,8100,5.04,4.1,05:45,1
+FW00097,Air India,Mumbai,Delhi,6800,1.94,4.5,17:50,0
+FW00098,Akasa Air,Mumbai,Delhi,10300,2.02,4.4,18:30,0
+FW00099,IndiGo,Mumbai,Delhi,6000,4.08,3.9,23:10,1
+FW00100,Air India,Mumbai,Delhi,9450,2.09,4.0,16:20,0
+FW00101,IndiGo,Mumbai,Bengaluru,5150,1.61,4.2,11:30,0
+FW00102,SpiceJet,Mumbai,Bengaluru,7500,1.77,4.1,05:10,0
+FW00103,Akasa Air,Mumbai,Bengaluru,6800,1.61,4.4,09:20,0
+FW00104,Air India,Mumbai,Bengaluru,5600,1.6,4.6,15:20,0
+FW00105,Akasa Air,Mumbai,Bengaluru,4700,4.68,4.5,17:45,1
+FW00106,SpiceJet,Mumbai,Hyderabad,4750,1.32,3.8,20:30,0
+FW00107,Air India,Mumbai,Hyderabad,4400,1.45,4.0,12:00,0
+FW00108,IndiGo,Mumbai,Hyderabad,4400,1.33,3.9,19:40,0
+FW00109,Air India Express,Mumbai,Hyderabad,5500,3.79,4.2,02:45,1
+FW00110,Akasa Air,Mumbai,Hyderabad,5350,1.5,4.0,14:30,0
+FW00111,Akasa Air,Mumbai,Chennai,9750,1.96,3.9,13:15,0
+FW00112,Akasa Air,Mumbai,Chennai,9200,2.05,4.1,02:00,0
+FW00113,Air India Express,Mumbai,Chennai,5300,5.88,3.6,22:20,2
+FW00114,Air India Express,Mumbai,Chennai,5800,2.04,4.1,01:45,0
+FW00115,IndiGo,Mumbai,Chennai,5200,3.97,3.9,10:40,1
+FW00116,Akasa Air,Mumbai,Kolkata,11850,2.7,4.5,07:10,0
+FW00117,IndiGo,Mumbai,Kolkata,10150,4.98,4.0,02:00,1
+FW00118,IndiGo,Mumbai,Kolkata,11850,5.62,3.9,19:45,1
+FW00119,IndiGo,Mumbai,Kolkata,9450,2.86,3.8,03:30,0
+FW00120,SpiceJet,Mumbai,Kolkata,10950,5.74,4.2,18:50,1
+FW00121,IndiGo,Mumbai,Pune,2850,1.0,4.1,00:15,0
+FW00122,IndiGo,Mumbai,Pune,2350,1.0,4.5,16:15,0
+FW00123,Air India,Mumbai,Pune,3200,3.48,4.7,00:45,1
+FW00124,IndiGo,Mumbai,Pune,2700,1.0,3.7,15:45,0
+FW00125,IndiGo,Mumbai,Pune,2750,2.81,3.9,09:00,1
+FW00126,IndiGo,Mumbai,Ahmedabad,3900,1.17,4.5,15:20,0
+FW00127,SpiceJet,Mumbai,Ahmedabad,5250,1.2,3.7,21:45,0
+FW00128,Air India,Mumbai,Ahmedabad,4300,1.1,3.9,08:00,0
+FW00129,Akasa Air,Mumbai,Ahmedabad,3450,1.17,4.4,15:20,0
+FW00130,Air India Express,Mumbai,Ahmedabad,4200,1.15,4.1,14:15,0
+FW00131,SpiceJet,Mumbai,Jaipur,5950,4.73,3.6,04:20,1
+FW00132,IndiGo,Mumbai,Jaipur,7150,1.83,4.3,03:00,0
+FW00133,Air India Express,Mumbai,Jaipur,4850,4.19,4.4,11:30,1
+FW00134,SpiceJet,Mumbai,Jaipur,7000,1.83,4.2,15:45,0
+FW00135,Akasa Air,Mumbai,Jaipur,6500,1.78,3.8,18:15,0
+FW00136,IndiGo,Mumbai,Lucknow,7700,4.84,4.4,08:30,1
+FW00137,Air India,Mumbai,Lucknow,7950,5.07,3.9,11:30,1
+FW00138,Air India Express,Mumbai,Lucknow,9000,2.03,4.3,15:20,0
+FW00139,SpiceJet,Mumbai,Lucknow,5950,4.64,4.1,09:10,1
+FW00140,Air India,Mumbai,Lucknow,9650,2.24,4.1,09:00,0
+FW00141,Air India,Mumbai,Kochi,9000,2.07,4.2,07:10,0
+FW00142,SpiceJet,Mumbai,Kochi,7350,2.15,3.9,08:20,0
+FW00143,IndiGo,Mumbai,Kochi,6150,2.13,3.7,22:00,0
+FW00144,IndiGo,Mumbai,Kochi,6100,5.17,4.4,04:10,1
+FW00145,SpiceJet,Mumbai,Kochi,5350,1.95,3.4,11:00,0
+FW00146,SpiceJet,Mumbai,Goa,4300,1.15,4.2,20:15,0
+FW00147,SpiceJet,Mumbai,Goa,3600,3.51,3.5,10:15,1
+FW00148,IndiGo,Mumbai,Goa,5250,1.2,3.8,05:45,0
+FW00149,Air India Express,Mumbai,Goa,4500,1.1,4.2,19:20,0
+FW00150,Air India,Mumbai,Goa,4700,1.18,4.3,13:10,0
+FW00151,Air India Express,Mumbai,Guwahati,12600,3.58,4.0,13:10,0
+FW00152,Air India Express,Mumbai,Guwahati,9950,3.7,3.7,06:10,0
+FW00153,Air India,Mumbai,Guwahati,12000,3.58,4.3,09:15,0
+FW00154,Akasa Air,Mumbai,Guwahati,11000,6.16,4.2,13:45,1
+FW00155,Air India Express,Mumbai,Guwahati,9100,3.27,3.7,04:30,0
+FW00156,Air India Express,Mumbai,Varanasi,6400,2.39,3.7,07:40,0
+FW00157,IndiGo,Mumbai,Varanasi,8950,5.22,4.2,10:15,1
+FW00158,IndiGo,Mumbai,Varanasi,6450,5.36,3.7,00:10,1
+FW00159,SpiceJet,Mumbai,Varanasi,9600,2.21,3.6,20:50,0
+FW00160,SpiceJet,Mumbai,Varanasi,7850,4.86,3.9,10:10,1
+FW00161,Akasa Air,Mumbai,Srinagar,13300,2.69,4.6,06:50,0
+FW00162,SpiceJet,Mumbai,Srinagar,10600,3.11,4.0,10:40,0
+FW00163,Air India,Mumbai,Srinagar,9450,2.84,4.6,19:00,0
+FW00164,Akasa Air,Mumbai,Srinagar,7950,2.7,3.9,11:40,0
+FW00165,Air India Express,Mumbai,Srinagar,12650,2.89,3.8,17:20,0
+FW00166,Air India Express,Mumbai,Indore,4450,1.17,3.7,03:20,0
+FW00167,SpiceJet,Mumbai,Indore,4850,1.22,3.6,12:45,0
+FW00168,Air India,Mumbai,Indore,5750,1.25,4.2,19:15,0
+FW00169,Akasa Air,Mumbai,Indore,4600,1.21,3.8,16:30,0
+FW00170,IndiGo,Mumbai,Indore,4400,3.9,4.0,06:50,1
+FW00171,Akasa Air,Mumbai,Nagpur,5200,1.58,3.9,22:20,0
+FW00172,Air India,Mumbai,Nagpur,5700,1.58,4.0,06:40,0
+FW00173,SpiceJet,Mumbai,Nagpur,4450,3.55,3.6,11:40,1
+FW00174,Air India Express,Mumbai,Nagpur,4850,1.41,4.1,04:10,0
+FW00175,Air India,Mumbai,Nagpur,4900,1.57,4.3,04:15,0
+FW00176,Akasa Air,Mumbai,Bhubaneswar,8050,5.02,4.6,03:30,1
+FW00177,IndiGo,Mumbai,Bhubaneswar,8950,2.5,4.4,22:30,0
+FW00178,Air India,Mumbai,Bhubaneswar,9750,2.59,3.9,04:45,0
+FW00179,IndiGo,Mumbai,Bhubaneswar,7500,2.38,4.1,01:10,0
+FW00180,Air India,Mumbai,Bhubaneswar,7700,4.81,4.4,07:50,1
+FW00181,Air India,Mumbai,Coimbatore,7200,4.59,4.4,12:15,1
+FW00182,Air India,Mumbai,Coimbatore,8350,1.82,4.1,04:00,0
+FW00183,Akasa Air,Mumbai,Coimbatore,6550,3.92,4.0,10:45,1
+FW00184,Air India Express,Mumbai,Coimbatore,5000,4.18,4.0,12:50,1
+FW00185,Akasa Air,Mumbai,Coimbatore,6950,4.33,4.5,19:00,1
+FW00186,Air India Express,Mumbai,Chandigarh,9750,4.84,4.4,22:40,1
+FW00187,SpiceJet,Mumbai,Chandigarh,8900,2.57,4.2,17:20,0
+FW00188,Akasa Air,Mumbai,Chandigarh,6650,4.78,4.6,13:40,1
+FW00189,Akasa Air,Mumbai,Chandigarh,9300,2.48,4.0,07:00,0
+FW00190,Air India Express,Mumbai,Chandigarh,10450,2.43,4.0,07:20,0
+FW00191,IndiGo,Bengaluru,Delhi,11500,5.38,3.9,02:30,1
+FW00192,IndiGo,Bengaluru,Delhi,8650,2.93,4.3,21:50,0
+FW00193,SpiceJet,Bengaluru,Delhi,9350,5.82,3.9,05:15,1
+FW00194,Air India Express,Bengaluru,Delhi,10150,5.05,3.9,16:00,1
+FW00195,Air India,Bengaluru,Delhi,11100,2.95,4.5,23:20,0
+FW00196,SpiceJet,Bengaluru,Mumbai,6650,3.97,3.9,07:30,1
+FW00197,Akasa Air,Bengaluru,Mumbai,7400,1.65,4.3,16:10,0
+FW00198,Air India,Bengaluru,Mumbai,6750,1.76,4.7,05:30,0
+FW00199,IndiGo,Bengaluru,Mumbai,5300,1.76,4.3,07:50,0
+FW00200,Akasa Air,Bengaluru,Mumbai,6750,1.68,4.6,07:10,0
+FW00201,IndiGo,Bengaluru,Hyderabad,4050,1.24,4.0,04:45,0
+FW00202,Akasa Air,Bengaluru,Hyderabad,4250,7.5,4.6,04:50,2
+FW00203,Air India,Bengaluru,Hyderabad,5100,1.12,4.3,04:20,0
+FW00204,Air India Express,Bengaluru,Hyderabad,5050,1.12,4.3,07:50,0
+FW00205,Akasa Air,Bengaluru,Hyderabad,5150,1.21,4.0,15:20,0
+FW00206,Akasa Air,Bengaluru,Chennai,2800,1.0,4.6,09:40,0
+FW00207,SpiceJet,Bengaluru,Chennai,3600,1.0,3.9,09:00,0
+FW00208,Air India Express,Bengaluru,Chennai,3000,4.0,4.2,10:30,1
+FW00209,IndiGo,Bengaluru,Chennai,3900,1.0,3.7,16:10,0
+FW00210,SpiceJet,Bengaluru,Chennai,4550,1.0,4.2,23:10,0
+FW00211,Akasa Air,Bengaluru,Kolkata,11050,4.8,4.3,01:00,1
+FW00212,Air India,Bengaluru,Kolkata,11150,2.67,4.1,21:45,0
+FW00213,Akasa Air,Bengaluru,Kolkata,8700,5.11,3.9,00:40,1
+FW00214,Air India,Bengaluru,Kolkata,12100,2.82,4.4,07:40,0
+FW00215,IndiGo,Bengaluru,Kolkata,7950,2.57,4.0,05:20,0
+FW00216,Air India Express,Bengaluru,Pune,6550,1.57,3.8,22:15,0
+FW00217,Air India Express,Bengaluru,Pune,5550,1.54,3.8,09:20,0
+FW00218,Air India Express,Bengaluru,Pune,6700,1.52,3.6,06:30,0
+FW00219,Air India Express,Bengaluru,Pune,6400,1.44,3.7,09:45,0
+FW00220,Akasa Air,Bengaluru,Pune,6100,1.44,3.9,15:20,0
+FW00221,Air India,Bengaluru,Ahmedabad,7450,2.28,4.6,23:10,0
+FW00222,Akasa Air,Bengaluru,Ahmedabad,8200,2.31,3.8,06:15,0
+FW00223,SpiceJet,Bengaluru,Ahmedabad,8650,2.34,3.6,04:10,0
+FW00224,Akasa Air,Bengaluru,Ahmedabad,10700,2.1,4.5,05:45,0
+FW00225,Air India Express,Bengaluru,Ahmedabad,7500,5.05,3.7,03:00,1
+FW00226,SpiceJet,Bengaluru,Jaipur,10550,2.81,4.2,03:20,0
+FW00227,Akasa Air,Bengaluru,Jaipur,10350,2.72,3.8,14:10,0
+FW00228,Akasa Air,Bengaluru,Jaipur,9050,4.28,4.0,00:10,1
+FW00229,Akasa Air,Bengaluru,Jaipur,7700,2.54,3.9,18:15,0
+FW00230,IndiGo,Bengaluru,Jaipur,10500,5.69,4.1,21:40,1
+FW00231,Air India Express,Bengaluru,Lucknow,8750,2.44,3.6,03:10,0
+FW00232,Akasa Air,Bengaluru,Lucknow,9750,2.71,4.1,17:40,0
+FW00233,IndiGo,Bengaluru,Lucknow,10000,2.62,4.2,05:40,0
+FW00234,SpiceJet,Bengaluru,Lucknow,7800,2.52,3.6,22:20,0
+FW00235,Air India,Bengaluru,Lucknow,9200,4.97,4.1,17:40,1
+FW00236,Air India Express,Bengaluru,Kochi,3350,1.1,4.1,08:45,0
+FW00237,SpiceJet,Bengaluru,Kochi,3750,1.0,3.7,17:40,0
+FW00238,Air India Express,Bengaluru,Kochi,3450,1.1,3.6,09:15,0
+FW00239,SpiceJet,Bengaluru,Kochi,3350,1.06,4.2,22:50,0
+FW00240,Air India Express,Bengaluru,Kochi,4300,1.05,4.0,11:50,0
+FW00241,SpiceJet,Bengaluru,Goa,5950,1.28,3.9,17:45,0
+FW00242,Akasa Air,Bengaluru,Goa,5100,1.24,3.8,08:10,0
+FW00243,Air India,Bengaluru,Goa,4100,3.11,4.6,01:20,1
+FW00244,SpiceJet,Bengaluru,Goa,4300,1.22,4.0,23:00,0
+FW00245,Air India Express,Bengaluru,Goa,4000,1.21,4.0,23:10,0
+FW00246,SpiceJet,Bengaluru,Guwahati,14300,3.07,3.6,05:20,0
+FW00247,Air India Express,Bengaluru,Guwahati,13550,3.17,4.1,09:20,0
+FW00248,Akasa Air,Bengaluru,Guwahati,11050,5.8,4.1,20:40,1
+FW00249,Air India Express,Bengaluru,Guwahati,10450,3.34,4.0,22:15,0
+FW00250,IndiGo,Bengaluru,Guwahati,13050,3.52,3.8,12:15,0
+FW00251,IndiGo,Bengaluru,Varanasi,9600,2.35,3.9,20:45,0
+FW00252,Air India,Bengaluru,Varanasi,8650,2.58,3.9,09:40,0
+FW00253,Air India,Bengaluru,Varanasi,10650,2.73,4.5,04:30,0
+FW00254,Air India,Bengaluru,Varanasi,8800,5.32,4.7,16:15,1
+FW00255,SpiceJet,Bengaluru,Varanasi,7600,2.61,3.7,03:10,0
+FW00256,Air India Express,Bengaluru,Srinagar,11550,4.08,4.3,08:20,0
+FW00257,Akasa Air,Bengaluru,Srinagar,11350,5.32,4.5,23:20,1
+FW00258,IndiGo,Bengaluru,Srinagar,13050,7.3,4.4,14:50,1
+FW00259,Air India,Bengaluru,Srinagar,13800,3.59,4.0,21:20,0
+FW00260,Akasa Air,Bengaluru,Srinagar,12150,3.41,4.1,21:10,0
+FW00261,Air India Express,Bengaluru,Indore,9800,1.87,4.1,21:20,0
+FW00262,Akasa Air,Bengaluru,Indore,8200,2.2,4.5,00:40,0
+FW00263,SpiceJet,Bengaluru,Indore,8650,1.91,4.2,22:40,0
+FW00264,Akasa Air,Bengaluru,Indore,8550,4.36,3.8,17:15,1
+FW00265,Air India Express,Bengaluru,Indore,7150,2.0,3.7,13:40,0
+FW00266,IndiGo,Bengaluru,Nagpur,7650,4.02,4.0,13:15,1
+FW00267,SpiceJet,Bengaluru,Nagpur,4950,1.84,3.9,03:15,0
+FW00268,Air India Express,Bengaluru,Nagpur,5100,1.69,4.0,01:50,0
+FW00269,Air India Express,Bengaluru,Nagpur,6600,4.84,4.2,20:50,1
+FW00270,SpiceJet,Bengaluru,Nagpur,7300,1.71,3.6,00:50,0
+FW00271,Air India Express,Bengaluru,Bhubaneswar,10850,1.99,4.2,07:15,0
+FW00272,IndiGo,Bengaluru,Bhubaneswar,8050,2.2,4.1,22:50,0
+FW00273,Air India,Bengaluru,Bhubaneswar,8950,5.47,4.2,05:40,1
+FW00274,SpiceJet,Bengaluru,Bhubaneswar,5350,4.43,3.5,03:20,1
+FW00275,Akasa Air,Bengaluru,Bhubaneswar,6950,6.58,4.4,13:40,2
+FW00276,Air India,Bengaluru,Coimbatore,3850,1.0,4.2,18:15,0
+FW00277,Air India,Bengaluru,Coimbatore,2950,1.0,4.2,22:15,0
+FW00278,IndiGo,Bengaluru,Coimbatore,2950,1.0,4.3,23:20,0
+FW00279,Air India,Bengaluru,Coimbatore,4000,1.0,4.6,18:30,0
+FW00280,Akasa Air,Bengaluru,Coimbatore,3450,1.0,4.4,19:00,0
+FW00281,IndiGo,Bengaluru,Chandigarh,13200,3.14,4.0,06:00,0
+FW00282,IndiGo,Bengaluru,Chandigarh,8750,5.93,3.8,20:00,1
+FW00283,Akasa Air,Bengaluru,Chandigarh,11700,3.24,4.6,11:45,0
+FW00284,Akasa Air,Bengaluru,Chandigarh,10050,2.93,4.5,18:00,0
+FW00285,Air India,Bengaluru,Chandigarh,10300,3.05,4.5,12:50,0
+FW00286,SpiceJet,Hyderabad,Delhi,8800,2.32,3.5,22:20,0
+FW00287,Akasa Air,Hyderabad,Delhi,11000,2.33,3.9,17:20,0
+FW00288,Akasa Air,Hyderabad,Delhi,11850,2.13,4.6,12:50,0
+FW00289,Air India Express,Hyderabad,Delhi,8450,2.1,4.1,18:10,0
+FW00290,Akasa Air,Hyderabad,Delhi,8850,2.1,4.3,20:20,0
+FW00291,Air India,Hyderabad,Mumbai,4300,3.8,4.0,00:50,1
+FW00292,SpiceJet,Hyderabad,Mumbai,5700,4.29,3.8,03:50,1
+FW00293,IndiGo,Hyderabad,Mumbai,5200,1.36,4.2,11:00,0
+FW00294,SpiceJet,Hyderabad,Mumbai,5000,1.36,3.6,16:50,0
+FW00295,SpiceJet,Hyderabad,Mumbai,6750,1.34,3.4,06:45,0
+FW00296,Akasa Air,Hyderabad,Bengaluru,4150,1.2,4.4,02:10,0
+FW00297,Akasa Air,Hyderabad,Bengaluru,4600,1.21,3.9,22:10,0
+FW00298,Akasa Air,Hyderabad,Bengaluru,4800,1.11,4.1,14:30,0
+FW00299,Air India,Hyderabad,Bengaluru,5800,1.2,4.7,17:20,0
+FW00300,SpiceJet,Hyderabad,Bengaluru,4650,1.14,3.6,08:20,0
+FW00301,Akasa Air,Hyderabad,Chennai,5000,1.32,3.9,06:10,0
+FW00302,IndiGo,Hyderabad,Chennai,5850,1.3,4.2,04:40,0
+FW00303,Air India Express,Hyderabad,Chennai,4500,1.27,4.3,23:00,0
+FW00304,IndiGo,Hyderabad,Chennai,4300,4.03,4.3,00:15,1
+FW00305,Akasa Air,Hyderabad,Chennai,4100,3.93,4.5,23:10,1
+FW00306,SpiceJet,Hyderabad,Kolkata,5950,2.18,3.6,08:30,0
+FW00307,Akasa Air,Hyderabad,Kolkata,9300,2.03,4.4,16:40,0
+FW00308,SpiceJet,Hyderabad,Kolkata,6000,8.31,4.1,03:50,2
+FW00309,Air India Express,Hyderabad,Kolkata,7750,2.2,4.2,15:40,0
+FW00310,Air India Express,Hyderabad,Kolkata,8450,2.09,4.0,14:20,0
+FW00311,IndiGo,Hyderabad,Pune,5850,1.21,4.4,23:20,0
+FW00312,Air India Express,Hyderabad,Pune,4100,3.67,4.0,12:15,1
+FW00313,Air India,Hyderabad,Pune,4200,1.29,4.1,06:10,0
+FW00314,Akasa Air,Hyderabad,Pune,3750,1.21,3.8,15:40,0
+FW00315,Air India Express,Hyderabad,Pune,4350,3.22,4.1,21:50,1
+FW00316,Akasa Air,Hyderabad,Ahmedabad,7650,1.78,3.9,02:10,0
+FW00317,Akasa Air,Hyderabad,Ahmedabad,5600,6.76,4.5,01:30,2
+FW00318,SpiceJet,Hyderabad,Ahmedabad,7050,1.84,3.5,07:00,0
+FW00319,IndiGo,Hyderabad,Ahmedabad,7800,1.72,3.7,17:15,0
+FW00320,SpiceJet,Hyderabad,Ahmedabad,7700,1.66,3.7,03:30,0
+FW00321,Air India,Hyderabad,Jaipur,7900,2.12,4.6,15:50,0
+FW00322,IndiGo,Hyderabad,Jaipur,8250,2.19,3.8,23:10,0
+FW00323,SpiceJet,Hyderabad,Jaipur,7950,2.02,4.1,21:20,0
+FW00324,IndiGo,Hyderabad,Jaipur,8250,2.13,4.5,18:15,0
+FW00325,IndiGo,Hyderabad,Jaipur,7900,5.01,4.2,00:40,1
+FW00326,Air India,Hyderabad,Lucknow,7050,1.88,4.3,02:00,0
+FW00327,Air India,Hyderabad,Lucknow,6800,1.92,4.5,08:20,0
+FW00328,Air India,Hyderabad,Lucknow,8450,2.12,3.9,05:50,0
+FW00329,SpiceJet,Hyderabad,Lucknow,6900,3.73,3.5,00:20,1
+FW00330,SpiceJet,Hyderabad,Lucknow,8700,1.97,3.6,08:20,0
+FW00331,Akasa Air,Hyderabad,Kochi,4750,1.55,3.8,13:50,0
+FW00332,Air India Express,Hyderabad,Kochi,5700,1.57,3.6,17:50,0
+FW00333,Air India Express,Hyderabad,Kochi,5800,1.58,4.4,20:10,0
+FW00334,Air India,Hyderabad,Kochi,6900,7.05,4.3,07:50,2
+FW00335,Air India Express,Hyderabad,Kochi,8100,1.61,3.8,18:40,0
+FW00336,Air India,Hyderabad,Goa,6350,1.2,4.0,08:30,0
+FW00337,Air India,Hyderabad,Goa,5750,4.34,3.9,13:50,1
+FW00338,IndiGo,Hyderabad,Goa,4500,3.26,3.7,19:15,1
+FW00339,Akasa Air,Hyderabad,Goa,3650,3.62,4.2,21:20,1
+FW00340,IndiGo,Hyderabad,Goa,4450,1.25,4.5,05:45,0
+FW00341,SpiceJet,Hyderabad,Guwahati,11300,2.62,3.8,08:30,0
+FW00342,Air India,Hyderabad,Guwahati,9050,3.13,4.5,08:50,0
+FW00343,SpiceJet,Hyderabad,Guwahati,9650,2.95,3.5,01:00,0
+FW00344,Akasa Air,Hyderabad,Guwahati,10100,4.71,4.0,16:10,1
+FW00345,SpiceJet,Hyderabad,Guwahati,13000,2.63,4.0,23:10,0
+FW00346,Akasa Air,Hyderabad,Varanasi,7900,2.06,4.0,02:45,0
+FW00347,SpiceJet,Hyderabad,Varanasi,7550,2.1,3.9,16:45,0
+FW00348,Air India,Hyderabad,Varanasi,9650,1.85,4.5,04:45,0
+FW00349,Akasa Air,Hyderabad,Varanasi,7200,1.88,4.2,02:30,0
+FW00350,Air India Express,Hyderabad,Varanasi,8200,3.86,4.2,10:45,1
+FW00351,IndiGo,Hyderabad,Srinagar,14800,6.11,4.0,00:30,1
+FW00352,Akasa Air,Hyderabad,Srinagar,14150,3.13,4.4,18:45,0
+FW00353,Akasa Air,Hyderabad,Srinagar,11350,6.2,4.4,22:15,1
+FW00354,Air India Express,Hyderabad,Srinagar,12800,6.03,4.0,07:10,1
+FW00355,Air India Express,Hyderabad,Srinagar,11600,2.91,4.2,14:40,0
+FW00356,Air India,Hyderabad,Indore,5950,1.52,4.1,13:45,0
+FW00357,Akasa Air,Hyderabad,Indore,5500,1.47,3.9,12:50,0
+FW00358,Air India Express,Hyderabad,Indore,6800,1.46,4.3,12:20,0
+FW00359,Air India Express,Hyderabad,Indore,6400,1.4,4.1,12:10,0
+FW00360,Air India,Hyderabad,Indore,4950,3.63,4.6,05:50,1
+FW00361,IndiGo,Hyderabad,Nagpur,5500,1.15,4.5,07:50,0
+FW00362,Akasa Air,Hyderabad,Nagpur,4500,1.08,4.6,21:45,0
+FW00363,SpiceJet,Hyderabad,Nagpur,3500,1.13,3.6,00:20,0
+FW00364,IndiGo,Hyderabad,Nagpur,5500,1.19,3.9,18:40,0
+FW00365,Akasa Air,Hyderabad,Nagpur,4150,1.14,3.8,00:50,0
+FW00366,IndiGo,Hyderabad,Bhubaneswar,7250,4.71,3.8,19:20,1
+FW00367,Air India Express,Hyderabad,Bhubaneswar,5350,1.63,3.7,05:30,0
+FW00368,Air India Express,Hyderabad,Bhubaneswar,5800,1.84,3.6,06:45,0
+FW00369,SpiceJet,Hyderabad,Bhubaneswar,5450,7.15,3.4,19:40,2
+FW00370,IndiGo,Hyderabad,Bhubaneswar,5150,7.04,4.4,11:00,2
+FW00371,IndiGo,Hyderabad,Coimbatore,6100,1.61,4.5,05:00,0
+FW00372,SpiceJet,Hyderabad,Coimbatore,6450,1.63,3.6,00:20,0
+FW00373,Akasa Air,Hyderabad,Coimbatore,6200,1.44,4.3,15:40,0
+FW00374,Air India,Hyderabad,Coimbatore,5000,1.52,4.4,08:20,0
+FW00375,SpiceJet,Hyderabad,Coimbatore,6550,1.62,4.2,14:15,0
+FW00376,IndiGo,Hyderabad,Chandigarh,9450,4.55,4.0,12:50,1
+FW00377,Air India Express,Hyderabad,Chandigarh,9650,5.45,4.1,11:50,1
+FW00378,Air India Express,Hyderabad,Chandigarh,9250,2.68,4.3,10:20,0
+FW00379,Air India Express,Hyderabad,Chandigarh,9250,2.85,3.7,04:40,0
+FW00380,SpiceJet,Hyderabad,Chandigarh,11350,2.4,3.8,01:00,0
+FW00381,Akasa Air,Chennai,Delhi,11850,3.12,3.9,22:45,0
+FW00382,Air India Express,Chennai,Delhi,9400,3.14,3.6,16:50,0
+FW00383,Air India Express,Chennai,Delhi,9650,2.7,3.9,02:20,0
+FW00384,Air India Express,Chennai,Delhi,9150,3.08,3.8,05:15,0
+FW00385,SpiceJet,Chennai,Delhi,14000,5.29,3.5,08:20,1
+FW00386,Air India,Chennai,Mumbai,7050,1.94,4.5,05:40,0
+FW00387,Air India Express,Chennai,Mumbai,7450,1.9,3.6,05:10,0
+FW00388,Air India,Chennai,Mumbai,8900,1.95,4.4,18:40,0
+FW00389,IndiGo,Chennai,Mumbai,7650,1.9,4.3,23:40,0
+FW00390,Air India,Chennai,Mumbai,6800,4.7,4.5,08:10,1
+FW00391,SpiceJet,Chennai,Bengaluru,4200,1.0,4.0,19:15,0
+FW00392,Akasa Air,Chennai,Bengaluru,3100,1.0,4.2,14:10,0
+FW00393,IndiGo,Chennai,Bengaluru,4000,1.0,4.1,17:30,0
+FW00394,SpiceJet,Chennai,Bengaluru,3900,1.0,4.0,19:00,0
+FW00395,Air India,Chennai,Bengaluru,3250,1.0,4.7,23:15,0
+FW00396,Akasa Air,Chennai,Hyderabad,4250,1.28,4.1,18:10,0
+FW00397,SpiceJet,Chennai,Hyderabad,4800,1.2,3.9,03:15,0
+FW00398,Air India Express,Chennai,Hyderabad,4300,1.3,3.7,22:40,0
+FW00399,SpiceJet,Chennai,Hyderabad,4950,1.17,3.9,16:00,0
+FW00400,SpiceJet,Chennai,Hyderabad,4750,6.32,3.9,20:10,2
+FW00401,Akasa Air,Chennai,Kolkata,11000,2.47,4.5,03:15,0
+FW00402,SpiceJet,Chennai,Kolkata,7300,2.32,4.0,18:40,0
+FW00403,SpiceJet,Chennai,Kolkata,9000,7.8,3.4,07:20,2
+FW00404,SpiceJet,Chennai,Kolkata,9900,2.31,3.7,15:00,0
+FW00405,Air India,Chennai,Kolkata,10750,2.36,4.6,09:50,0
+FW00406,Akasa Air,Chennai,Pune,7150,1.7,4.4,03:00,0
+FW00407,IndiGo,Chennai,Pune,4750,1.84,4.4,23:00,0
+FW00408,IndiGo,Chennai,Pune,8800,1.67,4.5,03:30,0
+FW00409,SpiceJet,Chennai,Pune,6400,1.84,4.1,13:50,0
+FW00410,Air India,Chennai,Pune,5250,5.9,3.9,04:20,2
+FW00411,IndiGo,Chennai,Ahmedabad,7900,2.27,3.7,12:00,0
+FW00412,Air India,Chennai,Ahmedabad,6750,4.12,4.5,22:15,1
+FW00413,Air India,Chennai,Ahmedabad,8400,2.28,4.3,09:10,0
+FW00414,Air India,Chennai,Ahmedabad,8650,5.93,4.6,01:50,2
+FW00415,SpiceJet,Chennai,Ahmedabad,8650,5.37,4.2,15:30,1
+FW00416,Air India,Chennai,Jaipur,10900,2.94,4.7,02:45,0
+FW00417,Air India,Chennai,Jaipur,9650,2.87,4.5,15:10,0
+FW00418,IndiGo,Chennai,Jaipur,10200,2.54,3.7,03:50,0
+FW00419,IndiGo,Chennai,Jaipur,9950,2.68,4.5,08:40,0
+FW00420,SpiceJet,Chennai,Jaipur,10150,2.77,4.2,05:50,0
+FW00421,Akasa Air,Chennai,Lucknow,8500,2.9,4.0,12:40,0
+FW00422,IndiGo,Chennai,Lucknow,10000,2.44,4.4,06:10,0
+FW00423,IndiGo,Chennai,Lucknow,13300,2.45,4.0,02:45,0
+FW00424,SpiceJet,Chennai,Lucknow,8050,5.38,3.8,09:15,1
+FW00425,Akasa Air,Chennai,Lucknow,7750,2.71,4.0,05:40,0
+FW00426,IndiGo,Chennai,Kochi,4950,1.19,4.1,20:40,0
+FW00427,Air India,Chennai,Kochi,4800,1.22,4.2,00:50,0
+FW00428,Air India Express,Chennai,Kochi,4250,3.68,3.8,21:15,1
+FW00429,IndiGo,Chennai,Kochi,3600,3.49,4.4,09:20,1
+FW00430,SpiceJet,Chennai,Kochi,4350,1.32,4.1,08:50,0
+FW00431,Air India Express,Chennai,Goa,5050,1.5,3.7,02:40,0
+FW00432,Air India Express,Chennai,Goa,5700,1.64,4.2,01:50,0
+FW00433,Akasa Air,Chennai,Goa,4650,3.77,4.6,19:00,1
+FW00434,IndiGo,Chennai,Goa,7100,1.55,4.0,07:40,0
+FW00435,Air India,Chennai,Goa,6250,1.49,4.1,06:45,0
+FW00436,IndiGo,Chennai,Guwahati,14150,3.0,4.0,17:45,0
+FW00437,Air India,Chennai,Guwahati,8950,3.03,3.9,22:15,0
+FW00438,Air India,Chennai,Guwahati,11800,5.35,4.7,17:00,1
+FW00439,Air India Express,Chennai,Guwahati,11800,2.88,4.0,08:45,0
+FW00440,Air India,Chennai,Guwahati,9600,3.3,4.7,04:40,0
+FW00441,IndiGo,Chennai,Varanasi,8500,5.07,3.7,06:50,1
+FW00442,Air India Express,Chennai,Varanasi,10900,7.17,4.0,14:40,2
+FW00443,Air India,Chennai,Varanasi,8100,2.45,4.1,05:20,0
+FW00444,Akasa Air,Chennai,Varanasi,9150,2.44,4.6,11:45,0
+FW00445,Air India Express,Chennai,Varanasi,10500,2.37,4.4,08:40,0
+FW00446,Akasa Air,Chennai,Srinagar,15050,3.83,4.5,22:10,0
+FW00447,Akasa Air,Chennai,Srinagar,17300,3.87,3.8,03:10,0
+FW00448,Air India,Chennai,Srinagar,15850,6.66,4.7,03:20,1
+FW00449,IndiGo,Chennai,Srinagar,14150,3.77,4.1,22:00,0
+FW00450,Air India,Chennai,Srinagar,13300,6.22,4.1,23:15,1
+FW00451,Air India,Chennai,Indore,5900,2.05,4.3,18:30,0
+FW00452,SpiceJet,Chennai,Indore,10050,2.09,4.0,10:30,0
+FW00453,Air India Express,Chennai,Indore,8850,2.28,4.3,11:00,0
+FW00454,Akasa Air,Chennai,Indore,6750,2.02,4.6,04:20,0
+FW00455,IndiGo,Chennai,Indore,8250,2.09,4.2,20:50,0
+FW00456,SpiceJet,Chennai,Nagpur,7600,4.1,3.8,01:45,1
+FW00457,IndiGo,Chennai,Nagpur,5300,4.82,4.4,14:45,1
+FW00458,IndiGo,Chennai,Nagpur,6400,3.95,4.4,12:10,1
+FW00459,Akasa Air,Chennai,Nagpur,6400,1.89,4.4,03:00,0
+FW00460,Akasa Air,Chennai,Nagpur,6200,3.66,4.1,16:30,1
+FW00461,Air India,Chennai,Bhubaneswar,6950,6.19,4.6,02:10,2
+FW00462,IndiGo,Chennai,Bhubaneswar,7200,5.72,4.1,03:00,2
+FW00463,Air India,Chennai,Bhubaneswar,7800,2.0,4.5,05:40,0
+FW00464,SpiceJet,Chennai,Bhubaneswar,6600,1.97,4.0,00:30,0
+FW00465,IndiGo,Chennai,Bhubaneswar,7350,1.85,4.4,17:45,0
+FW00466,Akasa Air,Chennai,Coimbatore,4150,3.06,4.6,17:30,1
+FW00467,SpiceJet,Chennai,Coimbatore,4650,1.11,3.4,01:00,0
+FW00468,SpiceJet,Chennai,Coimbatore,4100,1.11,4.1,19:15,0
+FW00469,Air India,Chennai,Coimbatore,3550,1.05,4.4,07:00,0
+FW00470,SpiceJet,Chennai,Coimbatore,4800,1.14,3.5,02:20,0
+FW00471,IndiGo,Chennai,Chandigarh,13700,3.58,4.5,10:20,0
+FW00472,Akasa Air,Chennai,Chandigarh,13150,3.13,4.0,07:50,0
+FW00473,IndiGo,Chennai,Chandigarh,8750,3.59,4.3,20:20,0
+FW00474,SpiceJet,Chennai,Chandigarh,9200,3.16,4.2,07:15,0
+FW00475,Air India Express,Chennai,Chandigarh,11200,3.47,4.3,03:45,0
+FW00476,Air India Express,Kolkata,Delhi,8050,6.57,4.1,10:50,2
+FW00477,Air India Express,Kolkata,Delhi,8800,4.79,4.3,07:20,1
+FW00478,SpiceJet,Kolkata,Delhi,9350,2.17,3.9,00:15,0
+FW00479,Air India Express,Kolkata,Delhi,8350,2.21,4.3,04:50,0
+FW00480,Air India Express,Kolkata,Delhi,9200,2.3,3.8,19:20,0
+FW00481,SpiceJet,Kolkata,Mumbai,13100,2.74,4.0,04:00,0
+FW00482,Akasa Air,Kolkata,Mumbai,9900,2.99,4.3,08:40,0
+FW00483,Akasa Air,Kolkata,Mumbai,12900,2.82,4.0,01:10,0
+FW00484,IndiGo,Kolkata,Mumbai,10250,2.6,4.1,11:00,0
+FW00485,SpiceJet,Kolkata,Mumbai,12700,2.87,3.9,13:30,0
+FW00486,SpiceJet,Kolkata,Bengaluru,12550,2.59,4.2,03:30,0
+FW00487,Akasa Air,Kolkata,Bengaluru,9350,5.71,3.9,23:50,1
+FW00488,Air India Express,Kolkata,Bengaluru,11500,5.68,4.3,18:15,1
+FW00489,Air India,Kolkata,Bengaluru,8200,5.01,4.0,21:45,1
+FW00490,Akasa Air,Kolkata,Bengaluru,12050,5.31,4.4,10:20,1
+FW00491,Air India,Kolkata,Hyderabad,8600,2.14,4.6,10:50,0
+FW00492,Air India Express,Kolkata,Hyderabad,9950,2.34,4.2,00:50,0
+FW00493,Air India Express,Kolkata,Hyderabad,8150,4.24,3.8,11:30,1
+FW00494,Air India Express,Kolkata,Hyderabad,8950,2.14,3.6,20:40,0
+FW00495,IndiGo,Kolkata,Hyderabad,7800,2.07,4.3,18:40,0
+FW00496,Air India Express,Kolkata,Chennai,8800,2.65,3.7,04:45,0
+FW00497,IndiGo,Kolkata,Chennai,7700,2.48,4.3,13:20,0
+FW00498,IndiGo,Kolkata,Chennai,9650,5.25,3.8,18:00,1
+FW00499,SpiceJet,Kolkata,Chennai,7150,2.28,4.1,00:00,0
+FW00500,SpiceJet,Kolkata,Chennai,7900,2.59,3.4,14:10,0
+FW00501,IndiGo,Kolkata,Pune,9900,5.31,4.3,11:50,1
+FW00502,IndiGo,Kolkata,Pune,9550,2.79,4.2,10:10,0
+FW00503,Air India,Kolkata,Pune,10000,2.95,4.7,16:45,0
+FW00504,Air India Express,Kolkata,Pune,10000,4.33,3.9,15:30,1
+FW00505,Air India,Kolkata,Pune,8200,4.67,4.2,21:45,1
+FW00506,Air India Express,Kolkata,Ahmedabad,10800,2.8,4.1,18:10,0
+FW00507,Air India Express,Kolkata,Ahmedabad,13250,2.99,3.7,20:20,0
+FW00508,SpiceJet,Kolkata,Ahmedabad,9500,2.57,3.8,02:50,0
+FW00509,SpiceJet,Kolkata,Ahmedabad,9450,2.61,3.8,12:00,0
+FW00510,Air India Express,Kolkata,Ahmedabad,10800,2.69,4.0,23:30,0
+FW00511,Air India Express,Kolkata,Jaipur,10450,4.69,3.9,11:40,1
+FW00512,SpiceJet,Kolkata,Jaipur,9000,2.21,4.0,15:40,0
+FW00513,SpiceJet,Kolkata,Jaipur,9950,2.47,4.1,15:15,0
+FW00514,Air India,Kolkata,Jaipur,10500,4.5,4.0,13:40,1
+FW00515,Air India,Kolkata,Jaipur,9200,2.46,4.1,20:10,0
+FW00516,Akasa Air,Kolkata,Lucknow,7450,1.86,4.3,20:30,0
+FW00517,IndiGo,Kolkata,Lucknow,7650,4.05,4.0,23:15,1
+FW00518,Akasa Air,Kolkata,Lucknow,8050,1.79,4.5,10:10,0
+FW00519,IndiGo,Kolkata,Lucknow,6750,1.67,4.3,19:10,0
+FW00520,Air India Express,Kolkata,Lucknow,6000,1.9,4.2,20:45,0
+FW00521,Air India Express,Kolkata,Kochi,8900,3.36,4.1,20:50,0
+FW00522,IndiGo,Kolkata,Kochi,11050,3.28,4.2,13:50,0
+FW00523,Air India,Kolkata,Kochi,11250,5.35,4.6,19:30,1
+FW00524,Air India,Kolkata,Kochi,12950,3.17,4.2,14:00,0
+FW00525,IndiGo,Kolkata,Kochi,13350,3.04,4.0,15:10,0
+FW00526,IndiGo,Kolkata,Goa,9800,7.87,4.1,02:20,2
+FW00527,IndiGo,Kolkata,Goa,11400,5.94,4.5,22:15,1
+FW00528,Air India Express,Kolkata,Goa,14300,3.13,4.0,02:00,0
+FW00529,IndiGo,Kolkata,Goa,12250,2.93,3.8,12:45,0
+FW00530,SpiceJet,Kolkata,Goa,10450,6.15,3.5,00:50,1
+FW00531,Air India Express,Kolkata,Guwahati,4450,1.2,4.1,02:40,0
+FW00532,Air India Express,Kolkata,Guwahati,4450,1.19,3.7,00:00,0
+FW00533,Akasa Air,Kolkata,Guwahati,5150,4.19,4.5,12:00,1
+FW00534,SpiceJet,Kolkata,Guwahati,4650,3.97,4.2,01:45,1
+FW00535,Air India,Kolkata,Guwahati,3800,1.23,4.2,15:20,0
+FW00536,IndiGo,Kolkata,Varanasi,6000,1.52,4.3,14:50,0
+FW00537,IndiGo,Kolkata,Varanasi,4450,3.19,4.0,15:10,1
+FW00538,Akasa Air,Kolkata,Varanasi,6100,1.37,4.5,01:30,0
+FW00539,Air India Express,Kolkata,Varanasi,5700,1.46,4.2,12:15,0
+FW00540,Akasa Air,Kolkata,Varanasi,7200,1.51,4.5,14:15,0
+FW00541,Air India Express,Kolkata,Srinagar,11000,3.07,4.3,16:00,0
+FW00542,SpiceJet,Kolkata,Srinagar,10750,3.22,4.2,10:45,0
+FW00543,Air India,Kolkata,Srinagar,14550,3.19,4.7,04:50,0
+FW00544,SpiceJet,Kolkata,Srinagar,9550,3.14,3.9,08:20,0
+FW00545,SpiceJet,Kolkata,Srinagar,11150,5.6,4.1,12:40,1
+FW00546,Air India,Kolkata,Indore,7800,2.23,3.9,14:45,0
+FW00547,Air India Express,Kolkata,Indore,8250,2.25,4.1,16:15,0
+FW00548,Air India,Kolkata,Indore,7450,2.33,4.3,20:00,0
+FW00549,Air India,Kolkata,Indore,7250,2.39,4.2,05:30,0
+FW00550,Air India Express,Kolkata,Indore,8600,2.17,4.4,04:50,0
+FW00551,Air India,Kolkata,Nagpur,7700,1.81,4.6,13:30,0
+FW00552,SpiceJet,Kolkata,Nagpur,6750,1.89,3.7,17:00,0
+FW00553,Air India Express,Kolkata,Nagpur,7900,1.75,4.2,13:50,0
+FW00554,IndiGo,Kolkata,Nagpur,8700,1.75,4.4,14:30,0
+FW00555,Akasa Air,Kolkata,Nagpur,6750,1.97,4.6,09:00,0
+FW00556,Akasa Air,Kolkata,Bhubaneswar,3900,1.02,4.3,17:40,0
+FW00557,Air India Express,Kolkata,Bhubaneswar,4850,1.11,4.2,01:40,0
+FW00558,SpiceJet,Kolkata,Bhubaneswar,4450,1.03,3.8,14:45,0
+FW00559,Air India Express,Kolkata,Bhubaneswar,3600,1.06,4.0,23:50,0
+FW00560,IndiGo,Kolkata,Bhubaneswar,5000,1.07,4.4,07:40,0
+FW00561,Akasa Air,Kolkata,Coimbatore,14400,2.78,4.1,17:20,0
+FW00562,Akasa Air,Kolkata,Coimbatore,12450,3.23,3.8,16:10,0
+FW00563,Air India,Kolkata,Coimbatore,11050,3.09,4.6,08:50,0
+FW00564,Akasa Air,Kolkata,Coimbatore,9600,3.09,4.4,21:40,0
+FW00565,Akasa Air,Kolkata,Coimbatore,9650,3.25,4.0,22:20,0
+FW00566,Air India Express,Kolkata,Chandigarh,7050,2.69,4.4,07:30,0
+FW00567,SpiceJet,Kolkata,Chandigarh,8200,5.06,3.6,14:40,1
+FW00568,Akasa Air,Kolkata,Chandigarh,8750,2.39,4.2,23:30,0
+FW00569,Air India Express,Kolkata,Chandigarh,8100,2.5,3.6,07:30,0
+FW00570,Air India Express,Kolkata,Chandigarh,9500,2.6,4.1,14:15,0
+FW00571,Air India Express,Pune,Delhi,9200,2.05,4.2,02:15,0
+FW00572,Akasa Air,Pune,Delhi,7550,2.06,4.6,12:20,0
+FW00573,Air India Express,Pune,Delhi,9250,2.18,3.7,22:40,0
+FW00574,Air India,Pune,Delhi,11100,2.22,3.9,06:30,0
+FW00575,Akasa Air,Pune,Delhi,9900,2.04,4.6,09:45,0
+FW00576,IndiGo,Pune,Mumbai,2550,1.0,3.9,16:40,0
+FW00577,SpiceJet,Pune,Mumbai,3150,1.0,3.4,09:15,0
+FW00578,IndiGo,Pune,Mumbai,3000,1.0,3.7,16:40,0
+FW00579,Air India,Pune,Mumbai,2400,1.0,4.7,10:30,0
+FW00580,Air India,Pune,Mumbai,3250,1.0,4.3,10:45,0
+FW00581,SpiceJet,Pune,Bengaluru,5600,5.07,4.1,06:10,2
+FW00582,Air India Express,Pune,Bengaluru,5400,1.53,3.9,10:15,0
+FW00583,Air India Express,Pune,Bengaluru,4250,3.27,4.4,08:50,1
+FW00584,SpiceJet,Pune,Bengaluru,6500,1.46,3.8,16:10,0
+FW00585,SpiceJet,Pune,Bengaluru,6550,1.51,3.8,12:15,0
+FW00586,Air India,Pune,Hyderabad,4300,1.28,4.3,15:20,0
+FW00587,Air India Express,Pune,Hyderabad,6050,1.21,3.9,13:10,0
+FW00588,IndiGo,Pune,Hyderabad,3950,3.0,4.4,12:15,1
+FW00589,SpiceJet,Pune,Hyderabad,4250,1.2,3.7,12:45,0
+FW00590,Akasa Air,Pune,Hyderabad,4700,1.21,4.0,23:10,0
+FW00591,Akasa Air,Pune,Chennai,9450,1.85,4.3,06:10,0
+FW00592,SpiceJet,Pune,Chennai,7050,1.7,3.6,02:50,0
+FW00593,Air India,Pune,Chennai,6050,1.93,4.6,20:45,0
+FW00594,Air India,Pune,Chennai,7750,1.8,4.6,17:00,0
+FW00595,Akasa Air,Pune,Chennai,7050,1.74,4.5,10:40,0
+FW00596,Air India Express,Pune,Kolkata,9300,2.82,3.8,12:40,0
+FW00597,IndiGo,Pune,Kolkata,9300,5.5,4.0,06:40,1
+FW00598,SpiceJet,Pune,Kolkata,8950,2.88,4.0,15:50,0
+FW00599,Akasa Air,Pune,Kolkata,11050,5.83,3.9,04:50,1
+FW00600,Akasa Air,Pune,Kolkata,9450,2.54,4.4,18:45,0
+FW00601,SpiceJet,Pune,Ahmedabad,4650,1.25,3.7,10:20,0
+FW00602,Air India Express,Pune,Ahmedabad,5800,1.3,4.0,01:15,0
+FW00603,Akasa Air,Pune,Ahmedabad,5150,3.59,3.9,06:00,1
+FW00604,SpiceJet,Pune,Ahmedabad,5250,4.27,3.8,16:10,1
+FW00605,Air India,Pune,Ahmedabad,4300,4.31,4.7,17:40,1
+FW00606,SpiceJet,Pune,Jaipur,7950,1.96,4.1,14:00,0
+FW00607,IndiGo,Pune,Jaipur,5900,1.75,4.5,18:10,0
+FW00608,Air India Express,Pune,Jaipur,6050,1.97,4.1,21:30,0
+FW00609,Air India Express,Pune,Jaipur,8150,1.8,3.7,16:10,0
+FW00610,Akasa Air,Pune,Jaipur,7450,3.94,4.6,15:15,1
+FW00611,SpiceJet,Pune,Lucknow,8700,2.08,4.1,02:40,0
+FW00612,Air India,Pune,Lucknow,7650,1.99,4.1,06:50,0
+FW00613,Air India,Pune,Lucknow,6950,4.83,4.2,22:45,1
+FW00614,Air India Express,Pune,Lucknow,9200,2.22,4.2,19:00,0
+FW00615,Akasa Air,Pune,Lucknow,9950,2.01,4.4,23:15,0
+FW00616,Akasa Air,Pune,Kochi,7500,4.98,4.3,06:30,1
+FW00617,Air India Express,Pune,Kochi,5700,1.84,3.8,11:20,0
+FW00618,Air India Express,Pune,Kochi,7450,1.76,3.6,07:30,0
+FW00619,Akasa Air,Pune,Kochi,7500,1.99,4.1,14:00,0
+FW00620,IndiGo,Pune,Kochi,8800,1.95,3.9,12:00,0
+FW00621,SpiceJet,Pune,Goa,4650,1.03,3.7,02:40,0
+FW00622,Akasa Air,Pune,Goa,4350,6.67,4.3,19:30,2
+FW00623,SpiceJet,Pune,Goa,3650,1.0,4.2,18:10,0
+FW00624,Akasa Air,Pune,Goa,4050,1.0,4.4,21:15,0
+FW00625,Air India,Pune,Goa,3650,1.0,3.9,08:20,0
+FW00626,Air India,Pune,Guwahati,10450,5.27,4.7,05:40,1
+FW00627,Air India Express,Pune,Guwahati,9950,5.23,4.3,19:40,1
+FW00628,Air India,Pune,Guwahati,14550,3.3,4.1,23:50,0
+FW00629,Air India,Pune,Guwahati,12000,8.15,4.5,12:40,2
+FW00630,Air India Express,Pune,Guwahati,10700,6.15,4.2,06:10,1
+FW00631,Air India Express,Pune,Varanasi,7550,2.33,4.2,06:45,0
+FW00632,Air India,Pune,Varanasi,7400,2.37,4.0,20:20,0
+FW00633,Air India,Pune,Varanasi,9300,2.26,4.0,02:10,0
+FW00634,SpiceJet,Pune,Varanasi,9300,2.05,4.2,01:30,0
+FW00635,SpiceJet,Pune,Varanasi,8650,4.59,4.2,19:20,1
+FW00636,Air India,Pune,Srinagar,11300,2.82,4.6,07:00,0
+FW00637,Air India,Pune,Srinagar,10750,4.93,4.6,11:45,1
+FW00638,SpiceJet,Pune,Srinagar,9350,4.97,4.1,08:50,1
+FW00639,Air India,Pune,Srinagar,14250,2.82,4.6,18:45,0
+FW00640,Air India Express,Pune,Srinagar,12500,3.06,3.6,20:15,0
+FW00641,Air India Express,Pune,Indore,4650,1.3,4.0,23:50,0
+FW00642,Air India,Pune,Indore,3900,1.17,4.2,02:20,0
+FW00643,Air India Express,Pune,Indore,5150,1.31,4.1,11:45,0
+FW00644,Akasa Air,Pune,Indore,4250,1.25,4.0,01:50,0
+FW00645,SpiceJet,Pune,Indore,4600,1.27,4.0,04:45,0
+FW00646,Akasa Air,Pune,Nagpur,4150,3.92,4.6,06:20,1
+FW00647,IndiGo,Pune,Nagpur,4050,1.35,3.8,09:10,0
+FW00648,Akasa Air,Pune,Nagpur,4950,1.46,4.0,19:45,0
+FW00649,SpiceJet,Pune,Nagpur,5500,4.53,3.8,18:30,1
+FW00650,Air India Express,Pune,Nagpur,5850,1.41,4.1,06:15,0
+FW00651,Akasa Air,Pune,Bhubaneswar,10500,2.19,4.3,16:40,0
+FW00652,IndiGo,Pune,Bhubaneswar,11100,2.31,4.0,00:50,0
+FW00653,IndiGo,Pune,Bhubaneswar,7300,2.3,4.0,01:45,0
+FW00654,IndiGo,Pune,Bhubaneswar,8900,2.31,4.3,13:00,0
+FW00655,Air India,Pune,Bhubaneswar,7400,2.32,4.4,07:20,0
+FW00656,Akasa Air,Pune,Coimbatore,6450,1.72,4.2,02:15,0
+FW00657,Akasa Air,Pune,Coimbatore,7800,4.71,4.6,10:40,1
+FW00658,Akasa Air,Pune,Coimbatore,5250,4.75,4.2,03:40,1
+FW00659,IndiGo,Pune,Coimbatore,4800,7.36,4.3,17:45,2
+FW00660,SpiceJet,Pune,Coimbatore,6150,1.86,3.7,01:45,0
+FW00661,Air India Express,Pune,Chandigarh,8900,5.31,3.6,04:10,1
+FW00662,SpiceJet,Pune,Chandigarh,9150,2.36,4.1,23:40,0
+FW00663,Air India Express,Pune,Chandigarh,12400,2.34,4.0,09:40,0
+FW00664,Air India Express,Pune,Chandigarh,9000,8.72,3.7,19:20,2
+FW00665,Akasa Air,Pune,Chandigarh,6900,5.46,4.1,04:00,1
+FW00666,Air India,Ahmedabad,Delhi,4900,1.7,4.0,20:30,0
+FW00667,Air India Express,Ahmedabad,Delhi,4550,3.72,3.6,23:10,1
+FW00668,Akasa Air,Ahmedabad,Delhi,6300,1.54,4.1,16:10,0
+FW00669,SpiceJet,Ahmedabad,Delhi,6200,1.52,3.4,02:00,0
+FW00670,Air India Express,Ahmedabad,Delhi,6100,1.49,3.6,00:10,0
+FW00671,SpiceJet,Ahmedabad,Mumbai,4800,6.17,4.1,13:15,2
+FW00672,Air India Express,Ahmedabad,Mumbai,5100,1.12,4.4,07:15,0
+FW00673,Akasa Air,Ahmedabad,Mumbai,4200,3.35,4.6,03:50,1
+FW00674,Akasa Air,Ahmedabad,Mumbai,4550,1.11,4.3,22:30,0
+FW00675,Air India,Ahmedabad,Mumbai,4750,3.34,4.5,08:50,1
+FW00676,IndiGo,Ahmedabad,Bengaluru,7900,2.37,3.7,20:10,0
+FW00677,IndiGo,Ahmedabad,Bengaluru,8050,2.29,3.7,23:10,0
+FW00678,SpiceJet,Ahmedabad,Bengaluru,10350,2.21,4.2,23:10,0
+FW00679,SpiceJet,Ahmedabad,Bengaluru,8000,4.67,4.2,20:45,1
+FW00680,IndiGo,Ahmedabad,Bengaluru,6050,4.56,4.1,12:30,1
+FW00681,Air India,Ahmedabad,Hyderabad,6500,1.65,3.9,18:20,0
+FW00682,IndiGo,Ahmedabad,Hyderabad,5200,1.79,4.5,02:30,0
+FW00683,Akasa Air,Ahmedabad,Hyderabad,8100,1.9,3.9,06:15,0
+FW00684,Air India,Ahmedabad,Hyderabad,5200,1.65,4.6,22:20,0
+FW00685,SpiceJet,Ahmedabad,Hyderabad,8400,4.11,3.8,07:50,1
+FW00686,IndiGo,Ahmedabad,Chennai,6800,4.62,3.9,20:10,1
+FW00687,Air India,Ahmedabad,Chennai,11700,2.42,4.6,07:50,0
+FW00688,Air India,Ahmedabad,Chennai,7650,2.62,4.4,06:50,0
+FW00689,Akasa Air,Ahmedabad,Chennai,9400,4.64,4.5,13:00,1
+FW00690,Air India Express,Ahmedabad,Chennai,7750,2.48,4.1,06:10,0
+FW00691,Akasa Air,Ahmedabad,Kolkata,8950,5.13,4.2,00:15,1
+FW00692,Akasa Air,Ahmedabad,Kolkata,7800,2.72,4.2,03:45,0
+FW00693,Air India Express,Ahmedabad,Kolkata,8800,4.76,3.8,20:45,1
+FW00694,IndiGo,Ahmedabad,Kolkata,9200,2.91,4.0,00:00,0
+FW00695,SpiceJet,Ahmedabad,Kolkata,11050,2.7,4.0,00:15,0
+FW00696,Air India,Ahmedabad,Pune,5200,1.18,4.7,03:00,0
+FW00697,SpiceJet,Ahmedabad,Pune,5550,1.3,3.8,03:20,0
+FW00698,Air India,Ahmedabad,Pune,5200,1.3,4.0,02:45,0
+FW00699,Air India Express,Ahmedabad,Pune,3350,7.09,3.8,19:50,2
+FW00700,Akasa Air,Ahmedabad,Pune,3350,3.53,4.2,14:00,1
+FW00701,Air India,Ahmedabad,Jaipur,5400,1.21,4.1,04:15,0
+FW00702,SpiceJet,Ahmedabad,Jaipur,4250,1.25,4.0,18:45,0
+FW00703,SpiceJet,Ahmedabad,Jaipur,4850,1.29,3.8,12:15,0
+FW00704,Air India Express,Ahmedabad,Jaipur,6050,1.24,3.7,01:20,0
+FW00705,IndiGo,Ahmedabad,Jaipur,3900,1.2,4.0,09:50,0
+FW00706,SpiceJet,Ahmedabad,Lucknow,6950,1.82,4.1,02:15,0
+FW00707,SpiceJet,Ahmedabad,Lucknow,6500,1.7,4.1,15:15,0
+FW00708,Air India Express,Ahmedabad,Lucknow,7050,4.98,3.8,11:50,1
+FW00709,Air India,Ahmedabad,Lucknow,7200,1.71,4.5,01:30,0
+FW00710,Air India Express,Ahmedabad,Lucknow,6100,1.8,4.0,21:15,0
+FW00711,IndiGo,Ahmedabad,Kochi,7300,2.79,4.3,21:45,0
+FW00712,SpiceJet,Ahmedabad,Kochi,9800,2.58,3.7,14:45,0
+FW00713,Akasa Air,Ahmedabad,Kochi,9400,5.44,4.0,11:40,1
+FW00714,Air India,Ahmedabad,Kochi,9050,2.73,4.0,07:50,0
+FW00715,Air India,Ahmedabad,Kochi,11300,2.38,4.6,22:15,0
+FW00716,Air India,Ahmedabad,Goa,5350,3.89,4.5,21:15,1
+FW00717,IndiGo,Ahmedabad,Goa,5650,1.86,4.2,13:20,0
+FW00718,SpiceJet,Ahmedabad,Goa,5150,1.79,4.2,22:45,0
+FW00719,Air India Express,Ahmedabad,Goa,4800,1.61,3.7,11:15,0
+FW00720,IndiGo,Ahmedabad,Goa,6050,1.62,4.1,05:50,0
+FW00721,Air India,Ahmedabad,Guwahati,9500,2.95,4.5,07:50,0
+FW00722,Akasa Air,Ahmedabad,Guwahati,10200,5.48,4.0,15:10,1
+FW00723,SpiceJet,Ahmedabad,Guwahati,9950,5.76,3.5,23:45,1
+FW00724,IndiGo,Ahmedabad,Guwahati,12150,5.5,4.0,12:30,1
+FW00725,Akasa Air,Ahmedabad,Guwahati,14450,3.42,4.4,09:40,0
+FW00726,IndiGo,Ahmedabad,Varanasi,7800,4.76,4.5,04:30,1
+FW00727,Air India Express,Ahmedabad,Varanasi,8000,4.48,3.6,09:45,1
+FW00728,Air India,Ahmedabad,Varanasi,8650,1.92,4.5,10:10,0
+FW00729,SpiceJet,Ahmedabad,Varanasi,6700,3.76,4.2,15:20,1
+FW00730,SpiceJet,Ahmedabad,Varanasi,7000,2.05,3.7,01:15,0
+FW00731,SpiceJet,Ahmedabad,Srinagar,8750,2.21,4.2,14:40,0
+FW00732,IndiGo,Ahmedabad,Srinagar,9350,2.26,4.1,00:15,0
+FW00733,SpiceJet,Ahmedabad,Srinagar,8800,4.03,3.7,10:50,1
+FW00734,Air India Express,Ahmedabad,Srinagar,8300,2.3,4.1,18:30,0
+FW00735,Akasa Air,Ahmedabad,Srinagar,8450,2.05,3.9,11:20,0
+FW00736,SpiceJet,Ahmedabad,Indore,4900,1.0,4.1,21:50,0
+FW00737,Air India,Ahmedabad,Indore,3600,3.98,4.4,08:00,1
+FW00738,SpiceJet,Ahmedabad,Indore,3500,3.69,3.9,09:30,1
+FW00739,Air India,Ahmedabad,Indore,3950,3.55,4.5,13:00,1
+FW00740,Akasa Air,Ahmedabad,Indore,3900,1.05,3.8,18:10,0
+FW00741,Air India Express,Ahmedabad,Nagpur,5400,1.55,3.9,12:15,0
+FW00742,Air India Express,Ahmedabad,Nagpur,4500,4.44,4.4,07:30,1
+FW00743,Air India Express,Ahmedabad,Nagpur,4450,3.44,3.8,18:00,1
+FW00744,SpiceJet,Ahmedabad,Nagpur,5050,1.58,3.6,19:50,0
+FW00745,Air India Express,Ahmedabad,Nagpur,4350,4.1,3.9,14:40,1
+FW00746,Air India Express,Ahmedabad,Bhubaneswar,11400,2.27,4.4,06:10,0
+FW00747,Air India,Ahmedabad,Bhubaneswar,8500,2.28,4.7,10:20,0
+FW00748,IndiGo,Ahmedabad,Bhubaneswar,11550,2.49,3.7,12:00,0
+FW00749,Air India,Ahmedabad,Bhubaneswar,10450,5.22,3.9,01:50,1
+FW00750,Air India Express,Ahmedabad,Bhubaneswar,12300,2.53,3.7,18:30,0
+FW00751,IndiGo,Ahmedabad,Coimbatore,8300,2.38,3.8,18:45,0
+FW00752,Akasa Air,Ahmedabad,Coimbatore,10500,4.53,4.5,18:30,1
+FW00753,Akasa Air,Ahmedabad,Coimbatore,7400,4.69,3.8,09:30,1
+FW00754,Air India,Ahmedabad,Coimbatore,10900,2.35,4.6,22:10,0
+FW00755,Air India Express,Ahmedabad,Coimbatore,10650,2.57,4.3,00:45,0
+FW00756,IndiGo,Ahmedabad,Chandigarh,7850,1.81,3.9,04:45,0
+FW00757,IndiGo,Ahmedabad,Chandigarh,5250,1.74,4.5,22:45,0
+FW00758,Akasa Air,Ahmedabad,Chandigarh,7650,1.75,4.3,16:00,0
+FW00759,IndiGo,Ahmedabad,Chandigarh,6150,3.79,4.4,18:30,1
+FW00760,IndiGo,Ahmedabad,Chandigarh,8200,1.87,3.7,16:00,0
+FW00761,SpiceJet,Jaipur,Delhi,3300,1.0,3.7,09:00,0
+FW00762,Air India Express,Jaipur,Delhi,3500,1.0,3.7,03:20,0
+FW00763,IndiGo,Jaipur,Delhi,3850,1.0,4.3,20:00,0
+FW00764,Air India Express,Jaipur,Delhi,4200,1.0,4.3,15:10,0
+FW00765,SpiceJet,Jaipur,Delhi,3800,1.0,3.9,08:45,0
+FW00766,Air India,Jaipur,Mumbai,7600,1.73,4.3,12:00,0
+FW00767,IndiGo,Jaipur,Mumbai,6350,3.84,3.9,00:30,1
+FW00768,Akasa Air,Jaipur,Mumbai,6550,1.88,3.9,04:20,0
+FW00769,Air India Express,Jaipur,Mumbai,6900,1.95,3.9,02:50,0
+FW00770,Air India,Jaipur,Mumbai,7950,1.7,3.9,23:10,0
+FW00771,IndiGo,Jaipur,Bengaluru,10750,2.67,3.8,22:20,0
+FW00772,IndiGo,Jaipur,Bengaluru,9400,2.53,3.7,02:00,0
+FW00773,IndiGo,Jaipur,Bengaluru,9000,4.59,3.9,12:15,1
+FW00774,SpiceJet,Jaipur,Bengaluru,11150,2.8,3.8,17:45,0
+FW00775,Akasa Air,Jaipur,Bengaluru,8950,2.7,4.1,11:30,0
+FW00776,Akasa Air,Jaipur,Hyderabad,7550,2.05,4.1,23:20,0
+FW00777,Air India,Jaipur,Hyderabad,8750,2.0,4.3,10:20,0
+FW00778,Akasa Air,Jaipur,Hyderabad,8500,2.21,3.8,17:30,0
+FW00779,Air India Express,Jaipur,Hyderabad,6350,2.24,3.7,20:20,0
+FW00780,Air India Express,Jaipur,Hyderabad,6550,2.23,4.1,18:40,0
+FW00781,Air India Express,Jaipur,Chennai,12100,5.64,3.7,09:10,1
+FW00782,Air India,Jaipur,Chennai,11050,5.4,3.9,17:20,1
+FW00783,Air India,Jaipur,Chennai,9600,2.69,4.2,00:15,0
+FW00784,SpiceJet,Jaipur,Chennai,7900,2.58,3.5,21:50,0
+FW00785,IndiGo,Jaipur,Chennai,11150,2.7,3.9,15:45,0
+FW00786,Akasa Air,Jaipur,Kolkata,8150,2.22,4.0,20:20,0
+FW00787,Air India,Jaipur,Kolkata,9450,8.57,4.3,14:40,2
+FW00788,SpiceJet,Jaipur,Kolkata,7750,2.32,3.5,22:20,0
+FW00789,Air India,Jaipur,Kolkata,10250,2.47,4.5,23:10,0
+FW00790,Air India,Jaipur,Kolkata,8800,5.39,4.5,10:00,1
+FW00791,Air India,Jaipur,Pune,7900,1.79,4.3,22:10,0
+FW00792,Air India,Jaipur,Pune,6150,5.08,4.5,18:50,1
+FW00793,Air India,Jaipur,Pune,7050,7.05,4.4,08:50,2
+FW00794,IndiGo,Jaipur,Pune,6750,1.99,4.5,09:20,0
+FW00795,IndiGo,Jaipur,Pune,6000,1.94,4.1,08:40,0
+FW00796,IndiGo,Jaipur,Ahmedabad,5100,1.21,3.9,02:45,0
+FW00797,Air India Express,Jaipur,Ahmedabad,5600,7.52,4.1,08:50,2
+FW00798,IndiGo,Jaipur,Ahmedabad,5050,7.51,4.5,22:10,2
+FW00799,Air India,Jaipur,Ahmedabad,5900,1.2,4.1,12:40,0
+FW00800,SpiceJet,Jaipur,Ahmedabad,4700,4.08,3.8,08:00,1
+FW00801,Air India Express,Jaipur,Lucknow,4150,1.24,4.4,23:40,0
+FW00802,SpiceJet,Jaipur,Lucknow,3300,3.37,3.8,04:30,1
+FW00803,Akasa Air,Jaipur,Lucknow,3500,7.13,4.3,21:30,2
+FW00804,SpiceJet,Jaipur,Lucknow,5900,1.32,3.5,07:45,0
+FW00805,Akasa Air,Jaipur,Lucknow,4900,1.27,4.1,18:45,0
+FW00806,Air India Express,Jaipur,Kochi,14000,8.16,4.2,13:20,2
+FW00807,Air India,Jaipur,Kochi,8900,6.55,4.3,22:40,1
+FW00808,SpiceJet,Jaipur,Kochi,15450,3.16,3.9,17:20,0
+FW00809,IndiGo,Jaipur,Kochi,16200,2.83,4.1,16:20,0
+FW00810,IndiGo,Jaipur,Kochi,14150,3.2,4.5,09:20,0
+FW00811,IndiGo,Jaipur,Goa,10650,2.43,4.2,02:45,0
+FW00812,Akasa Air,Jaipur,Goa,8800,8.58,3.8,23:15,2
+FW00813,Air India Express,Jaipur,Goa,6950,2.43,4.1,14:50,0
+FW00814,Air India,Jaipur,Goa,9400,2.26,4.3,04:40,0
+FW00815,Akasa Air,Jaipur,Goa,9650,2.3,4.6,09:45,0
+FW00816,Akasa Air,Jaipur,Guwahati,11050,2.63,4.3,20:00,0
+FW00817,SpiceJet,Jaipur,Guwahati,10350,2.81,3.9,12:50,0
+FW00818,Akasa Air,Jaipur,Guwahati,8700,5.54,4.2,02:50,1
+FW00819,Akasa Air,Jaipur,Guwahati,9900,5.47,4.3,00:50,1
+FW00820,SpiceJet,Jaipur,Guwahati,8550,8.26,3.6,15:30,2
+FW00821,Air India Express,Jaipur,Varanasi,6400,1.56,4.4,22:45,0
+FW00822,SpiceJet,Jaipur,Varanasi,5050,1.53,3.9,14:15,0
+FW00823,Air India,Jaipur,Varanasi,6950,4.53,4.2,11:10,1
+FW00824,SpiceJet,Jaipur,Varanasi,6300,7.04,3.5,15:00,2
+FW00825,Air India,Jaipur,Varanasi,4800,1.44,3.9,03:50,0
+FW00826,Air India,Jaipur,Srinagar,6650,1.56,4.3,10:00,0
+FW00827,Air India Express,Jaipur,Srinagar,8200,1.76,3.8,01:00,0
+FW00828,IndiGo,Jaipur,Srinagar,5100,1.75,4.2,16:15,0
+FW00829,Air India,Jaipur,Srinagar,6950,1.68,4.2,22:15,0
+FW00830,Air India Express,Jaipur,Srinagar,6500,1.61,4.2,23:10,0
+FW00831,Air India,Jaipur,Indore,4850,1.11,4.7,19:30,0
+FW00832,Akasa Air,Jaipur,Indore,3350,3.71,4.6,01:45,1
+FW00833,Air India Express,Jaipur,Indore,4650,1.14,3.8,23:20,0
+FW00834,IndiGo,Jaipur,Indore,4750,1.17,4.2,00:50,0
+FW00835,IndiGo,Jaipur,Indore,5400,1.23,4.3,22:45,0
+FW00836,Air India,Jaipur,Nagpur,6100,1.48,4.4,22:45,0
+FW00837,IndiGo,Jaipur,Nagpur,4850,4.33,4.3,03:15,1
+FW00838,Akasa Air,Jaipur,Nagpur,6100,1.57,4.2,19:10,0
+FW00839,Akasa Air,Jaipur,Nagpur,4700,1.64,4.6,18:50,0
+FW00840,Air India,Jaipur,Nagpur,5150,1.47,4.3,13:45,0
+FW00841,Air India,Jaipur,Bhubaneswar,8150,2.09,4.2,19:30,0
+FW00842,Air India,Jaipur,Bhubaneswar,8600,2.25,4.3,14:30,0
+FW00843,Akasa Air,Jaipur,Bhubaneswar,8700,5.16,4.6,22:20,1
+FW00844,Akasa Air,Jaipur,Bhubaneswar,7750,2.1,4.3,11:15,0
+FW00845,Air India Express,Jaipur,Bhubaneswar,8350,4.36,4.4,15:10,1
+FW00846,Air India,Jaipur,Coimbatore,9950,3.1,4.2,14:50,0
+FW00847,SpiceJet,Jaipur,Coimbatore,9000,7.59,3.4,14:00,2
+FW00848,SpiceJet,Jaipur,Coimbatore,9200,6.27,3.8,05:00,1
+FW00849,Akasa Air,Jaipur,Coimbatore,10100,5.48,3.9,05:10,1
+FW00850,IndiGo,Jaipur,Coimbatore,11650,2.96,4.4,03:40,0
+FW00851,IndiGo,Jaipur,Chandigarh,4450,1.18,4.5,07:40,0
+FW00852,Akasa Air,Jaipur,Chandigarh,3250,3.09,4.1,09:40,1
+FW00853,Air India,Jaipur,Chandigarh,3850,1.15,4.3,14:50,0
+FW00854,SpiceJet,Jaipur,Chandigarh,4050,4.04,4.1,08:30,1
+FW00855,Air India,Jaipur,Chandigarh,4800,1.14,4.6,13:30,0
+FW00856,Air India Express,Lucknow,Delhi,3100,4.28,4.4,12:00,1
+FW00857,Akasa Air,Lucknow,Delhi,5100,1.18,4.4,08:45,0
+FW00858,Air India Express,Lucknow,Delhi,3750,5.13,4.4,21:40,2
+FW00859,Air India,Lucknow,Delhi,4750,1.11,4.5,22:10,0
+FW00860,Air India Express,Lucknow,Delhi,4250,1.11,3.9,18:50,0
+FW00861,Air India,Lucknow,Mumbai,7750,2.12,4.4,12:30,0
+FW00862,Air India Express,Lucknow,Mumbai,9500,2.17,4.0,19:10,0
+FW00863,IndiGo,Lucknow,Mumbai,7800,2.35,4.2,01:15,0
+FW00864,SpiceJet,Lucknow,Mumbai,8550,2.26,3.7,11:10,0
+FW00865,IndiGo,Lucknow,Mumbai,8800,2.09,4.1,03:45,0
+FW00866,Air India,Lucknow,Bengaluru,8700,2.49,4.2,14:30,0
+FW00867,Akasa Air,Lucknow,Bengaluru,10050,2.65,4.0,18:20,0
+FW00868,IndiGo,Lucknow,Bengaluru,10550,2.46,3.9,12:10,0
+FW00869,SpiceJet,Lucknow,Bengaluru,10750,2.88,3.7,07:30,0
+FW00870,Air India Express,Lucknow,Bengaluru,9050,2.86,4.2,17:50,0
+FW00871,IndiGo,Lucknow,Hyderabad,6100,4.34,3.8,17:40,1
+FW00872,Air India Express,Lucknow,Hyderabad,6100,1.88,4.2,13:15,0
+FW00873,IndiGo,Lucknow,Hyderabad,7850,6.49,4.1,08:45,2
+FW00874,SpiceJet,Lucknow,Hyderabad,7150,1.95,3.9,20:30,0
+FW00875,IndiGo,Lucknow,Hyderabad,8150,1.97,3.8,04:45,0
+FW00876,Air India Express,Lucknow,Chennai,9750,5.96,3.8,15:20,1
+FW00877,Air India,Lucknow,Chennai,13800,2.71,4.4,01:10,0
+FW00878,IndiGo,Lucknow,Chennai,10500,2.54,4.0,05:40,0
+FW00879,SpiceJet,Lucknow,Chennai,12050,5.42,3.7,19:00,1
+FW00880,Akasa Air,Lucknow,Chennai,13200,2.69,4.5,16:20,0
+FW00881,IndiGo,Lucknow,Kolkata,5200,1.73,4.0,14:15,0
+FW00882,Air India,Lucknow,Kolkata,7050,3.86,4.1,10:10,1
+FW00883,SpiceJet,Lucknow,Kolkata,6450,7.12,4.0,16:40,2
+FW00884,Air India Express,Lucknow,Kolkata,5400,6.43,3.9,02:45,2
+FW00885,Akasa Air,Lucknow,Kolkata,7100,1.73,3.8,01:40,0
+FW00886,Akasa Air,Lucknow,Pune,10950,2.07,4.0,16:15,0
+FW00887,Air India,Lucknow,Pune,7700,2.19,4.6,18:10,0
+FW00888,Air India,Lucknow,Pune,8950,2.27,4.7,21:40,0
+FW00889,IndiGo,Lucknow,Pune,9550,2.2,3.9,07:40,0
+FW00890,Akasa Air,Lucknow,Pune,6250,2.1,4.5,12:20,0
+FW00891,SpiceJet,Lucknow,Ahmedabad,8500,1.97,4.0,01:30,0
+FW00892,IndiGo,Lucknow,Ahmedabad,6400,3.48,4.2,08:40,1
+FW00893,Air India Express,Lucknow,Ahmedabad,7800,1.73,3.8,16:30,0
+FW00894,SpiceJet,Lucknow,Ahmedabad,5400,4.79,3.8,02:40,1
+FW00895,IndiGo,Lucknow,Ahmedabad,7050,1.69,3.9,00:50,0
+FW00896,Akasa Air,Lucknow,Jaipur,5300,1.22,4.0,18:40,0
+FW00897,Akasa Air,Lucknow,Jaipur,3700,1.2,3.8,06:30,0
+FW00898,Air India,Lucknow,Jaipur,5150,3.34,3.9,06:20,1
+FW00899,Air India,Lucknow,Jaipur,3500,1.2,4.2,20:50,0
+FW00900,SpiceJet,Lucknow,Jaipur,5000,1.2,3.6,03:50,0
+FW00901,Air India Express,Lucknow,Kochi,14500,8.19,3.9,10:20,2
+FW00902,Air India Express,Lucknow,Kochi,13100,2.94,4.2,17:40,0
+FW00903,SpiceJet,Lucknow,Kochi,10200,6.26,3.5,16:30,1
+FW00904,SpiceJet,Lucknow,Kochi,11400,3.48,3.8,15:40,0
+FW00905,Air India,Lucknow,Kochi,12400,5.6,4.7,09:20,1
+FW00906,Air India Express,Lucknow,Goa,10650,4.7,4.3,11:00,1
+FW00907,SpiceJet,Lucknow,Goa,9700,5.31,3.6,18:20,1
+FW00908,IndiGo,Lucknow,Goa,10750,2.34,4.0,04:15,0
+FW00909,IndiGo,Lucknow,Goa,7850,5.83,4.1,10:45,1
+FW00910,SpiceJet,Lucknow,Goa,7950,4.52,3.6,11:10,1
+FW00911,Akasa Air,Lucknow,Guwahati,8400,4.67,4.2,20:15,1
+FW00912,Akasa Air,Lucknow,Guwahati,9750,2.11,4.1,18:20,0
+FW00913,Akasa Air,Lucknow,Guwahati,7650,4.49,4.5,16:20,1
+FW00914,IndiGo,Lucknow,Guwahati,8200,3.98,4.5,23:15,1
+FW00915,Air India Express,Lucknow,Guwahati,7950,2.17,3.9,05:40,0
+FW00916,Air India,Lucknow,Varanasi,3250,1.0,4.6,20:50,0
+FW00917,Air India Express,Lucknow,Varanasi,3250,1.0,4.3,00:40,0
+FW00918,Akasa Air,Lucknow,Varanasi,3450,1.0,4.5,06:30,0
+FW00919,Air India,Lucknow,Varanasi,3200,5.58,4.1,08:30,2
+FW00920,Air India,Lucknow,Varanasi,4000,1.0,4.4,19:20,0
+FW00921,Air India,Lucknow,Srinagar,8400,4.42,3.9,16:40,1
+FW00922,Air India,Lucknow,Srinagar,6800,1.87,4.5,05:00,0
+FW00923,Air India,Lucknow,Srinagar,7500,3.63,4.5,16:00,1
+FW00924,Akasa Air,Lucknow,Srinagar,5900,1.88,4.0,22:15,0
+FW00925,Air India Express,Lucknow,Srinagar,6900,1.81,3.6,00:45,0
+FW00926,IndiGo,Lucknow,Indore,5350,5.01,4.0,06:30,2
+FW00927,Air India Express,Lucknow,Indore,5750,1.56,4.2,22:20,0
+FW00928,IndiGo,Lucknow,Indore,5400,3.9,4.1,20:20,1
+FW00929,Air India,Lucknow,Indore,5650,3.98,4.4,15:30,1
+FW00930,Air India,Lucknow,Indore,5200,1.45,4.2,10:50,0
+FW00931,Air India,Lucknow,Nagpur,5150,1.53,3.9,07:00,0
+FW00932,Akasa Air,Lucknow,Nagpur,4500,1.36,4.6,14:45,0
+FW00933,Akasa Air,Lucknow,Nagpur,5000,1.41,4.6,15:50,0
+FW00934,IndiGo,Lucknow,Nagpur,6300,1.46,4.1,00:30,0
+FW00935,Akasa Air,Lucknow,Nagpur,5350,4.7,4.1,20:50,1
+FW00936,Air India Express,Lucknow,Bhubaneswar,5800,1.69,4.1,14:10,0
+FW00937,Air India,Lucknow,Bhubaneswar,7500,4.73,3.9,11:40,1
+FW00938,Air India Express,Lucknow,Bhubaneswar,7250,1.63,4.3,22:45,0
+FW00939,Akasa Air,Lucknow,Bhubaneswar,8750,1.87,4.2,09:15,0
+FW00940,Air India Express,Lucknow,Bhubaneswar,8300,1.69,3.6,08:40,0
+FW00941,Akasa Air,Lucknow,Coimbatore,14200,3.09,4.0,12:45,0
+FW00942,Akasa Air,Lucknow,Coimbatore,10650,3.26,4.2,23:30,0
+FW00943,IndiGo,Lucknow,Coimbatore,11750,2.98,4.5,10:30,0
+FW00944,IndiGo,Lucknow,Coimbatore,9450,5.58,4.2,19:30,1
+FW00945,IndiGo,Lucknow,Coimbatore,11200,2.92,4.5,21:15,0
+FW00946,Air India Express,Lucknow,Chandigarh,5200,1.42,3.6,09:10,0
+FW00947,Akasa Air,Lucknow,Chandigarh,5650,1.31,4.5,21:30,0
+FW00948,IndiGo,Lucknow,Chandigarh,4250,1.42,4.3,09:40,0
+FW00949,Akasa Air,Lucknow,Chandigarh,5350,3.99,4.2,07:40,1
+FW00950,SpiceJet,Lucknow,Chandigarh,4650,1.42,4.1,02:00,0
+FW00951,Air India,Kochi,Delhi,10350,6.25,4.5,20:50,1
+FW00952,Air India,Kochi,Delhi,11550,3.42,3.9,17:30,0
+FW00953,IndiGo,Kochi,Delhi,17100,3.48,3.9,11:30,0
+FW00954,SpiceJet,Kochi,Delhi,11700,3.55,3.5,07:30,0
+FW00955,SpiceJet,Kochi,Delhi,10950,3.27,3.4,19:00,0
+FW00956,SpiceJet,Kochi,Mumbai,7750,3.73,3.5,16:50,1
+FW00957,Air India Express,Kochi,Mumbai,7750,1.88,4.3,07:00,0
+FW00958,IndiGo,Kochi,Mumbai,6450,4.05,4.2,19:15,1
+FW00959,Akasa Air,Kochi,Mumbai,8850,2.03,4.0,10:40,0
+FW00960,SpiceJet,Kochi,Mumbai,8550,4.61,3.6,11:00,1
+FW00961,Akasa Air,Kochi,Bengaluru,4600,5.92,4.6,10:40,2
+FW00962,SpiceJet,Kochi,Bengaluru,3150,1.0,3.5,21:15,0
+FW00963,IndiGo,Kochi,Bengaluru,3600,1.09,4.0,22:50,0
+FW00964,Air India Express,Kochi,Bengaluru,4500,3.92,3.9,08:20,1
+FW00965,IndiGo,Kochi,Bengaluru,3500,3.5,4.5,12:30,1
+FW00966,IndiGo,Kochi,Hyderabad,5250,1.65,3.9,17:50,0
+FW00967,Air India Express,Kochi,Hyderabad,8250,1.76,4.4,18:20,0
+FW00968,Air India Express,Kochi,Hyderabad,5150,1.69,4.2,13:50,0
+FW00969,Air India,Kochi,Hyderabad,7050,3.73,4.4,11:15,1
+FW00970,Akasa Air,Kochi,Hyderabad,5600,1.69,3.8,22:30,0
+FW00971,Air India Express,Kochi,Chennai,5000,1.31,4.0,17:30,0
+FW00972,Air India Express,Kochi,Chennai,4650,3.42,3.9,04:40,1
+FW00973,Akasa Air,Kochi,Chennai,5700,6.21,4.3,21:45,2
+FW00974,IndiGo,Kochi,Chennai,4050,3.96,4.1,20:20,1
+FW00975,Akasa Air,Kochi,Chennai,5650,3.91,4.6,03:30,1
+FW00976,Akasa Air,Kochi,Kolkata,11650,3.38,4.3,07:30,0
+FW00977,Air India Express,Kochi,Kolkata,11250,3.37,4.4,11:15,0
+FW00978,Air India Express,Kochi,Kolkata,10450,3.3,3.6,19:30,0
+FW00979,Air India,Kochi,Kolkata,9950,4.89,4.6,10:15,1
+FW00980,Akasa Air,Kochi,Kolkata,11700,3.02,4.5,17:00,0
+FW00981,Air India,Kochi,Pune,7900,1.85,4.4,05:50,0
+FW00982,Air India,Kochi,Pune,8850,2.01,4.2,14:45,0
+FW00983,IndiGo,Kochi,Pune,7050,4.81,3.9,23:15,1
+FW00984,Air India,Kochi,Pune,8250,3.69,4.7,04:20,1
+FW00985,SpiceJet,Kochi,Pune,6400,1.95,4.1,08:00,0
+FW00986,IndiGo,Kochi,Ahmedabad,10550,2.47,4.4,10:40,0
+FW00987,Akasa Air,Kochi,Ahmedabad,9100,2.78,4.1,19:20,0
+FW00988,Air India Express,Kochi,Ahmedabad,11250,2.38,4.3,09:15,0
+FW00989,Air India Express,Kochi,Ahmedabad,9450,2.52,3.6,11:00,0
+FW00990,Akasa Air,Kochi,Ahmedabad,9100,2.42,3.9,02:45,0
+FW00991,SpiceJet,Kochi,Jaipur,15400,3.21,3.6,16:40,0
+FW00992,IndiGo,Kochi,Jaipur,15800,2.9,4.4,16:00,0
+FW00993,Air India,Kochi,Jaipur,10550,3.05,4.7,16:40,0
+FW00994,SpiceJet,Kochi,Jaipur,10800,3.18,4.0,06:15,0
+FW00995,Air India,Kochi,Jaipur,14300,3.25,4.0,06:40,0
+FW00996,Air India Express,Kochi,Lucknow,10600,3.27,3.8,09:10,0
+FW00997,SpiceJet,Kochi,Lucknow,11500,5.54,4.0,12:15,1
+FW00998,Air India Express,Kochi,Lucknow,14050,3.26,4.0,01:15,0
+FW00999,Air India,Kochi,Lucknow,10000,3.35,4.0,10:00,0
+FW01000,Air India Express,Kochi,Lucknow,13800,5.34,3.7,09:50,1
+FW01001,SpiceJet,Kochi,Goa,4400,4.46,4.1,10:50,1
+FW01002,IndiGo,Kochi,Goa,5200,3.89,3.8,13:50,1
+FW01003,Air India,Kochi,Goa,6800,1.48,4.5,23:50,0
+FW01004,Air India,Kochi,Goa,4700,1.41,4.7,20:50,0
+FW01005,Air India Express,Kochi,Goa,5200,1.5,4.3,08:15,0
+FW01006,SpiceJet,Kochi,Guwahati,13950,3.55,3.4,08:10,0
+FW01007,Akasa Air,Kochi,Guwahati,11900,5.89,4.6,00:45,1
+FW01008,Air India Express,Kochi,Guwahati,18900,3.6,4.2,20:00,0
+FW01009,IndiGo,Kochi,Guwahati,12450,3.55,4.2,19:10,0
+FW01010,Air India,Kochi,Guwahati,11550,3.52,4.2,09:30,0
+FW01011,IndiGo,Kochi,Varanasi,13350,2.86,4.5,04:30,0
+FW01012,Akasa Air,Kochi,Varanasi,10400,2.91,3.8,20:45,0
+FW01013,Akasa Air,Kochi,Varanasi,12550,5.44,4.0,20:50,1
+FW01014,SpiceJet,Kochi,Varanasi,10300,2.88,4.0,07:50,0
+FW01015,Akasa Air,Kochi,Varanasi,8800,6.01,4.1,06:40,1
+FW01016,Air India,Kochi,Srinagar,16200,3.95,4.7,22:15,0
+FW01017,Air India,Kochi,Srinagar,17700,3.95,4.2,17:20,0
+FW01018,Akasa Air,Kochi,Srinagar,17650,4.63,4.5,21:30,0
+FW01019,SpiceJet,Kochi,Srinagar,12500,4.33,3.8,01:20,0
+FW01020,SpiceJet,Kochi,Srinagar,21800,4.16,4.2,03:50,0
+FW01021,Air India,Kochi,Indore,10100,2.33,4.4,00:50,0
+FW01022,IndiGo,Kochi,Indore,9500,2.33,3.8,01:45,0
+FW01023,Air India Express,Kochi,Indore,10700,4.42,4.3,20:50,1
+FW01024,Air India,Kochi,Indore,8600,5.52,4.0,14:10,1
+FW01025,Air India Express,Kochi,Indore,11100,2.66,4.1,12:40,0
+FW01026,Air India,Kochi,Nagpur,9350,2.38,3.9,19:45,0
+FW01027,IndiGo,Kochi,Nagpur,6850,6.62,3.7,20:45,2
+FW01028,Air India,Kochi,Nagpur,9950,2.14,4.3,10:20,0
+FW01029,SpiceJet,Kochi,Nagpur,7650,5.29,3.9,12:20,1
+FW01030,Air India Express,Kochi,Nagpur,9100,2.3,3.6,20:40,0
+FW01031,Air India Express,Kochi,Bhubaneswar,8300,4.53,3.6,11:10,1
+FW01032,IndiGo,Kochi,Bhubaneswar,8500,5.42,3.7,10:45,1
+FW01033,Akasa Air,Kochi,Bhubaneswar,9950,2.83,4.2,04:10,0
+FW01034,Air India Express,Kochi,Bhubaneswar,9150,2.75,4.2,02:45,0
+FW01035,SpiceJet,Kochi,Bhubaneswar,8950,2.58,3.5,20:45,0
+FW01036,Akasa Air,Kochi,Coimbatore,2500,7.14,3.9,18:20,2
+FW01037,Air India,Kochi,Coimbatore,2450,1.0,4.3,21:50,0
+FW01038,IndiGo,Kochi,Coimbatore,2900,2.93,4.0,16:20,1
+FW01039,Akasa Air,Kochi,Coimbatore,3350,1.0,4.5,07:20,0
+FW01040,Air India,Kochi,Coimbatore,3250,1.0,4.4,06:50,0
+FW01041,SpiceJet,Kochi,Chandigarh,18300,3.67,4.0,19:50,0
+FW01042,SpiceJet,Kochi,Chandigarh,17100,3.34,3.4,01:30,0
+FW01043,Air India Express,Kochi,Chandigarh,13450,3.76,4.3,05:40,0
+FW01044,SpiceJet,Kochi,Chandigarh,11600,3.59,3.9,04:10,0
+FW01045,Air India,Kochi,Chandigarh,16750,3.65,4.6,20:10,0
+FW01046,Air India Express,Goa,Delhi,7500,4.75,3.9,18:10,1
+FW01047,Akasa Air,Goa,Delhi,10000,2.67,4.5,18:00,0
+FW01048,Air India Express,Goa,Delhi,10250,2.47,3.6,15:40,0
+FW01049,IndiGo,Goa,Delhi,13300,2.64,3.7,15:50,0
+FW01050,SpiceJet,Goa,Delhi,8150,2.59,3.5,21:10,0
+FW01051,Air India,Goa,Mumbai,4150,1.14,4.1,06:45,0
+FW01052,SpiceJet,Goa,Mumbai,4000,1.2,3.5,16:50,0
+FW01053,Air India,Goa,Mumbai,3750,1.17,4.0,15:45,0
+FW01054,IndiGo,Goa,Mumbai,4300,1.12,4.5,08:15,0
+FW01055,Air India Express,Goa,Mumbai,3800,3.12,4.4,18:45,1
+FW01056,Akasa Air,Goa,Bengaluru,6000,1.21,4.3,00:00,0
+FW01057,SpiceJet,Goa,Bengaluru,5450,3.37,4.2,14:40,1
+FW01058,Air India Express,Goa,Bengaluru,4950,3.05,3.7,11:00,1
+FW01059,Air India Express,Goa,Bengaluru,4300,1.15,3.9,02:45,0
+FW01060,Air India,Goa,Bengaluru,5600,3.89,4.0,01:45,1
+FW01061,Air India Express,Goa,Hyderabad,5550,1.2,4.0,22:00,0
+FW01062,Air India,Goa,Hyderabad,4350,1.26,4.7,11:45,0
+FW01063,Akasa Air,Goa,Hyderabad,5050,1.25,4.0,05:00,0
+FW01064,Akasa Air,Goa,Hyderabad,5650,1.22,3.8,23:50,0
+FW01065,Akasa Air,Goa,Hyderabad,5400,1.29,4.3,22:40,0
+FW01066,IndiGo,Goa,Chennai,6250,1.51,4.5,06:10,0
+FW01067,IndiGo,Goa,Chennai,7450,1.67,3.7,02:45,0
+FW01068,Air India,Goa,Chennai,5850,4.1,4.6,14:30,1
+FW01069,IndiGo,Goa,Chennai,7000,1.52,4.4,09:40,0
+FW01070,Air India Express,Goa,Chennai,4550,4.39,4.1,01:15,1
+FW01071,IndiGo,Goa,Kolkata,10850,2.89,4.0,02:45,0
+FW01072,IndiGo,Goa,Kolkata,9650,8.13,3.7,13:15,2
+FW01073,Air India Express,Goa,Kolkata,8700,4.88,4.1,18:20,1
+FW01074,Akasa Air,Goa,Kolkata,9550,2.93,4.0,03:30,0
+FW01075,SpiceJet,Goa,Kolkata,12550,2.87,3.4,16:50,0
+FW01076,Air India,Goa,Pune,3600,3.09,4.4,16:20,1
+FW01077,Air India Express,Goa,Pune,3800,1.01,4.4,02:20,0
+FW01078,Akasa Air,Goa,Pune,3050,1.0,4.1,03:10,0
+FW01079,IndiGo,Goa,Pune,4200,1.05,4.0,05:40,0
+FW01080,SpiceJet,Goa,Pune,4550,1.0,3.4,22:30,0
+FW01081,Akasa Air,Goa,Ahmedabad,6900,1.77,4.4,21:50,0
+FW01082,Air India,Goa,Ahmedabad,5450,1.61,4.2,20:40,0
+FW01083,Akasa Air,Goa,Ahmedabad,4800,4.44,4.4,04:45,1
+FW01084,SpiceJet,Goa,Ahmedabad,7400,1.61,4.2,20:20,0
+FW01085,Air India Express,Goa,Ahmedabad,6900,1.71,3.7,03:40,0
+FW01086,Akasa Air,Goa,Jaipur,9150,4.24,4.2,21:10,1
+FW01087,Air India Express,Goa,Jaipur,9900,2.17,3.7,08:10,0
+FW01088,Air India,Goa,Jaipur,10550,2.25,3.9,13:40,0
+FW01089,SpiceJet,Goa,Jaipur,10000,2.3,3.9,14:20,0
+FW01090,Akasa Air,Goa,Jaipur,7600,4.37,4.6,21:20,1
+FW01091,SpiceJet,Goa,Lucknow,8400,2.38,3.6,11:10,0
+FW01092,SpiceJet,Goa,Lucknow,9900,6.87,3.7,09:30,2
+FW01093,Akasa Air,Goa,Lucknow,6700,4.32,4.2,18:15,1
+FW01094,Air India Express,Goa,Lucknow,12250,2.59,4.4,16:15,0
+FW01095,SpiceJet,Goa,Lucknow,10100,2.43,4.2,07:40,0
+FW01096,IndiGo,Goa,Kochi,5400,1.46,3.9,01:20,0
+FW01097,IndiGo,Goa,Kochi,5700,1.38,4.5,21:45,0
+FW01098,IndiGo,Goa,Kochi,5050,1.37,4.3,07:45,0
+FW01099,Akasa Air,Goa,Kochi,5250,3.27,4.6,22:50,1
+FW01100,Akasa Air,Goa,Kochi,7300,1.43,4.0,02:00,0
+FW01101,Air India Express,Goa,Guwahati,15850,3.69,4.2,02:00,0
+FW01102,IndiGo,Goa,Guwahati,16000,3.28,4.0,01:20,0
+FW01103,Akasa Air,Goa,Guwahati,12750,3.66,4.5,06:30,0
+FW01104,Air India,Goa,Guwahati,15500,3.26,4.1,03:15,0
+FW01105,Air India,Goa,Guwahati,15900,5.91,4.7,02:00,1
+FW01106,SpiceJet,Goa,Varanasi,9200,5.22,3.6,10:50,1
+FW01107,Akasa Air,Goa,Varanasi,12250,2.48,4.4,02:50,0
+FW01108,Air India Express,Goa,Varanasi,8900,5.6,3.6,13:00,1
+FW01109,Akasa Air,Goa,Varanasi,8500,2.73,4.1,00:10,0
+FW01110,Air India Express,Goa,Varanasi,9300,2.77,3.9,07:00,0
+FW01111,IndiGo,Goa,Srinagar,12250,5.57,4.0,20:00,1
+FW01112,Akasa Air,Goa,Srinagar,13200,8.88,4.3,14:45,2
+FW01113,Air India Express,Goa,Srinagar,10050,8.82,4.2,01:50,2
+FW01114,Akasa Air,Goa,Srinagar,11150,3.34,3.8,04:40,0
+FW01115,IndiGo,Goa,Srinagar,16750,3.19,4.0,01:15,0
+FW01116,Air India,Goa,Indore,7900,4.25,4.1,10:15,1
+FW01117,IndiGo,Goa,Indore,4700,3.93,4.2,14:50,1
+FW01118,Air India Express,Goa,Indore,6550,1.72,3.7,04:45,0
+FW01119,Akasa Air,Goa,Indore,7600,1.68,4.4,07:10,0
+FW01120,SpiceJet,Goa,Indore,6850,1.62,3.8,01:45,0
+FW01121,SpiceJet,Goa,Nagpur,5950,1.7,3.5,08:50,0
+FW01122,Akasa Air,Goa,Nagpur,5650,1.69,4.6,05:45,0
+FW01123,Air India,Goa,Nagpur,5000,1.7,4.7,09:15,0
+FW01124,Air India Express,Goa,Nagpur,8050,1.63,4.2,06:45,0
+FW01125,Air India Express,Goa,Nagpur,7900,4.09,3.7,04:50,1
+FW01126,IndiGo,Goa,Bhubaneswar,6400,6.97,4.5,19:45,2
+FW01127,Air India,Goa,Bhubaneswar,6600,2.65,4.4,19:50,0
+FW01128,Air India,Goa,Bhubaneswar,8400,4.5,4.0,14:15,1
+FW01129,Air India Express,Goa,Bhubaneswar,8350,4.96,4.4,00:30,1
+FW01130,Akasa Air,Goa,Bhubaneswar,10450,6.7,3.8,01:10,2
+FW01131,Air India,Goa,Coimbatore,6350,1.37,4.3,08:20,0
+FW01132,IndiGo,Goa,Coimbatore,5400,1.3,3.8,18:15,0
+FW01133,Air India,Goa,Coimbatore,5350,1.44,4.3,09:10,0
+FW01134,Air India Express,Goa,Coimbatore,4700,3.69,3.9,00:40,1
+FW01135,IndiGo,Goa,Coimbatore,5100,4.14,4.5,15:00,1
+FW01136,Akasa Air,Goa,Chandigarh,11450,3.2,4.4,20:30,0
+FW01137,SpiceJet,Goa,Chandigarh,14300,2.88,3.4,15:30,0
+FW01138,Akasa Air,Goa,Chandigarh,11700,5.15,4.1,03:10,1
+FW01139,Air India,Goa,Chandigarh,9950,2.93,4.1,23:50,0
+FW01140,Air India Express,Goa,Chandigarh,9150,5.45,3.8,05:15,1
+FW01141,SpiceJet,Guwahati,Delhi,7500,2.35,3.8,04:50,0
+FW01142,Akasa Air,Guwahati,Delhi,8300,2.38,3.9,10:00,0
+FW01143,Akasa Air,Guwahati,Delhi,9350,4.37,4.2,16:10,1
+FW01144,IndiGo,Guwahati,Delhi,10100,2.73,4.1,00:30,0
+FW01145,Air India Express,Guwahati,Delhi,7550,2.46,4.0,11:45,0
+FW01146,Akasa Air,Guwahati,Mumbai,12500,3.69,4.1,21:20,0
+FW01147,IndiGo,Guwahati,Mumbai,13650,3.09,4.1,14:00,0
+FW01148,SpiceJet,Guwahati,Mumbai,15400,3.41,3.4,03:50,0
+FW01149,SpiceJet,Guwahati,Mumbai,12500,3.3,3.8,14:15,0
+FW01150,Akasa Air,Guwahati,Mumbai,11250,7.31,4.0,04:20,2
+FW01151,Air India Express,Guwahati,Bengaluru,12650,6.03,4.1,02:50,1
+FW01152,Air India Express,Guwahati,Bengaluru,12300,3.48,3.9,08:50,0
+FW01153,SpiceJet,Guwahati,Bengaluru,13150,3.04,3.6,12:10,0
+FW01154,Air India,Guwahati,Bengaluru,15700,6.28,4.5,14:00,1
+FW01155,IndiGo,Guwahati,Bengaluru,12250,5.95,4.0,15:50,1
+FW01156,IndiGo,Guwahati,Hyderabad,10250,2.92,4.5,14:30,0
+FW01157,Air India,Guwahati,Hyderabad,7850,2.86,3.9,07:40,0
+FW01158,Air India Express,Guwahati,Hyderabad,10650,2.79,3.9,12:00,0
+FW01159,Akasa Air,Guwahati,Hyderabad,9900,3.12,4.3,01:50,0
+FW01160,SpiceJet,Guwahati,Hyderabad,7400,8.62,3.7,10:15,2
+FW01161,IndiGo,Guwahati,Chennai,13550,3.06,4.2,23:10,0
+FW01162,SpiceJet,Guwahati,Chennai,14200,3.15,3.4,18:50,0
+FW01163,SpiceJet,Guwahati,Chennai,13300,6.44,3.5,13:45,1
+FW01164,IndiGo,Guwahati,Chennai,13400,3.3,4.5,10:20,0
+FW01165,Air India,Guwahati,Chennai,10400,5.24,4.5,13:50,1
+FW01166,SpiceJet,Guwahati,Kolkata,6000,1.18,4.1,07:40,0
+FW01167,IndiGo,Guwahati,Kolkata,5300,4.15,4.1,11:10,1
+FW01168,IndiGo,Guwahati,Kolkata,4500,3.41,3.8,08:10,1
+FW01169,Air India Express,Guwahati,Kolkata,4300,4.33,4.2,04:20,1
+FW01170,Air India,Guwahati,Kolkata,4050,3.96,4.4,02:45,1
+FW01171,Air India Express,Guwahati,Pune,12950,3.52,4.2,18:40,0
+FW01172,Air India Express,Guwahati,Pune,10650,5.01,4.1,11:20,1
+FW01173,Air India Express,Guwahati,Pune,11450,3.44,3.6,04:10,0
+FW01174,Air India,Guwahati,Pune,12150,7.23,4.3,08:20,2
+FW01175,Air India Express,Guwahati,Pune,10400,6.13,3.9,14:50,1
+FW01176,Air India Express,Guwahati,Ahmedabad,10800,5.17,4.3,04:40,1
+FW01177,Air India Express,Guwahati,Ahmedabad,10300,6.39,4.4,22:00,1
+FW01178,Akasa Air,Guwahati,Ahmedabad,9500,5.22,4.4,06:10,1
+FW01179,Air India Express,Guwahati,Ahmedabad,12400,3.12,4.4,11:50,0
+FW01180,Akasa Air,Guwahati,Ahmedabad,13800,3.22,3.9,23:20,0
+FW01181,Air India,Guwahati,Jaipur,10250,5.82,4.1,22:40,1
+FW01182,SpiceJet,Guwahati,Jaipur,7850,5.89,3.6,07:15,1
+FW01183,SpiceJet,Guwahati,Jaipur,9750,2.76,3.9,17:30,0
+FW01184,Air India Express,Guwahati,Jaipur,9700,2.58,4.3,16:10,0
+FW01185,Air India,Guwahati,Jaipur,11050,4.51,4.6,06:40,1
+FW01186,Air India,Guwahati,Lucknow,5550,1.95,4.7,10:10,0
+FW01187,SpiceJet,Guwahati,Lucknow,7100,7.64,4.1,12:00,2
+FW01188,SpiceJet,Guwahati,Lucknow,7500,1.99,4.2,03:40,0
+FW01189,Akasa Air,Guwahati,Lucknow,8400,7.48,4.5,09:20,2
+FW01190,SpiceJet,Guwahati,Lucknow,5800,1.89,3.6,23:40,0
+FW01191,IndiGo,Guwahati,Kochi,20050,3.47,4.0,16:00,0
+FW01192,IndiGo,Guwahati,Kochi,16250,3.66,4.1,01:20,0
+FW01193,SpiceJet,Guwahati,Kochi,14000,3.64,3.6,20:40,0
+FW01194,Akasa Air,Guwahati,Kochi,11400,3.84,3.8,22:20,0
+FW01195,SpiceJet,Guwahati,Kochi,18500,3.48,4.1,21:40,0
+FW01196,Air India Express,Guwahati,Goa,18100,3.85,4.1,18:50,0
+FW01197,Akasa Air,Guwahati,Goa,14700,8.55,4.0,08:30,2
+FW01198,Air India,Guwahati,Goa,16800,3.85,3.9,20:40,0
+FW01199,Air India Express,Guwahati,Goa,11150,3.32,4.1,23:45,0
+FW01200,IndiGo,Guwahati,Goa,9300,5.92,4.0,04:00,1
+FW01201,Air India,Guwahati,Varanasi,7300,1.84,4.4,17:45,0
+FW01202,SpiceJet,Guwahati,Varanasi,5200,1.66,3.7,01:00,0
+FW01203,Air India,Guwahati,Varanasi,5850,1.86,3.9,04:30,0
+FW01204,SpiceJet,Guwahati,Varanasi,7900,4.21,3.4,03:30,1
+FW01205,SpiceJet,Guwahati,Varanasi,6600,1.7,3.8,05:10,0
+FW01206,SpiceJet,Guwahati,Srinagar,13000,5.8,3.4,09:50,1
+FW01207,Air India Express,Guwahati,Srinagar,8550,7.23,3.7,05:10,2
+FW01208,Air India,Guwahati,Srinagar,12400,6.95,4.3,09:30,2
+FW01209,Akasa Air,Guwahati,Srinagar,12900,5.71,4.3,22:50,1
+FW01210,IndiGo,Guwahati,Srinagar,14900,3.31,3.7,11:20,0
+FW01211,Air India,Guwahati,Indore,10800,5.7,4.5,08:00,1
+FW01212,Air India,Guwahati,Indore,10950,2.87,4.6,08:50,0
+FW01213,Air India Express,Guwahati,Indore,6800,5.81,3.7,16:00,1
+FW01214,Akasa Air,Guwahati,Indore,11650,3.04,4.5,23:40,0
+FW01215,Air India,Guwahati,Indore,14200,2.89,4.6,22:40,0
+FW01216,Air India,Guwahati,Nagpur,11900,2.33,4.2,21:45,0
+FW01217,SpiceJet,Guwahati,Nagpur,6800,5.39,3.9,20:20,1
+FW01218,SpiceJet,Guwahati,Nagpur,8250,2.62,3.5,17:20,0
+FW01219,Air India,Guwahati,Nagpur,7800,2.52,4.5,04:20,0
+FW01220,Akasa Air,Guwahati,Nagpur,9300,2.44,3.9,09:50,0
+FW01221,IndiGo,Guwahati,Bhubaneswar,6950,1.74,3.7,15:30,0
+FW01222,IndiGo,Guwahati,Bhubaneswar,6700,3.74,4.3,15:30,1
+FW01223,IndiGo,Guwahati,Bhubaneswar,6350,1.84,4.2,10:45,0
+FW01224,IndiGo,Guwahati,Bhubaneswar,6550,4.68,3.8,21:10,1
+FW01225,Air India Express,Guwahati,Bhubaneswar,5250,4.77,4.0,01:00,1
+FW01226,IndiGo,Guwahati,Coimbatore,14250,6.67,3.9,22:40,1
+FW01227,SpiceJet,Guwahati,Coimbatore,10550,5.74,3.6,07:40,1
+FW01228,SpiceJet,Guwahati,Coimbatore,13650,3.83,4.2,14:45,0
+FW01229,IndiGo,Guwahati,Coimbatore,11150,3.84,3.7,22:10,0
+FW01230,Air India,Guwahati,Coimbatore,9650,3.54,4.3,13:50,0
+FW01231,Air India,Guwahati,Chandigarh,8250,4.56,4.4,06:15,1
+FW01232,SpiceJet,Guwahati,Chandigarh,7600,2.64,3.4,15:45,0
+FW01233,IndiGo,Guwahati,Chandigarh,8500,4.75,3.9,22:00,1
+FW01234,SpiceJet,Guwahati,Chandigarh,8000,2.78,4.2,21:45,0
+FW01235,IndiGo,Guwahati,Chandigarh,10450,5.79,3.9,23:00,1
+FW01236,IndiGo,Varanasi,Delhi,4750,1.54,3.7,04:10,0
+FW01237,Air India,Varanasi,Delhi,4950,1.46,4.3,11:50,0
+FW01238,Akasa Air,Varanasi,Delhi,4600,3.58,4.4,09:45,1
+FW01239,Air India,Varanasi,Delhi,4850,4.49,4.4,12:20,1
+FW01240,Air India Express,Varanasi,Delhi,6000,1.57,4.0,04:10,0
+FW01241,IndiGo,Varanasi,Mumbai,9100,5.31,4.4,09:40,1
+FW01242,IndiGo,Varanasi,Mumbai,10700,2.13,4.3,10:15,0
+FW01243,SpiceJet,Varanasi,Mumbai,7300,4.6,4.1,04:50,1
+FW01244,Air India Express,Varanasi,Mumbai,7600,4.97,3.9,01:00,1
+FW01245,Air India Express,Varanasi,Mumbai,8850,2.1,4.4,14:45,0
+FW01246,SpiceJet,Varanasi,Bengaluru,7250,2.35,3.4,07:00,0
+FW01247,Air India Express,Varanasi,Bengaluru,9950,2.58,3.7,15:40,0
+FW01248,Air India Express,Varanasi,Bengaluru,12600,2.41,4.2,19:45,0
+FW01249,SpiceJet,Varanasi,Bengaluru,12800,2.7,4.2,09:40,0
+FW01250,SpiceJet,Varanasi,Bengaluru,8450,2.66,3.7,20:40,0
+FW01251,SpiceJet,Varanasi,Hyderabad,7950,2.05,4.1,23:15,0
+FW01252,Air India Express,Varanasi,Hyderabad,7400,2.05,4.4,12:20,0
+FW01253,Akasa Air,Varanasi,Hyderabad,9450,1.89,4.2,20:15,0
+FW01254,IndiGo,Varanasi,Hyderabad,8100,1.89,3.9,10:40,0
+FW01255,SpiceJet,Varanasi,Hyderabad,9050,2.11,3.7,05:00,0
+FW01256,Akasa Air,Varanasi,Chennai,9800,6.75,3.9,11:30,2
+FW01257,SpiceJet,Varanasi,Chennai,10500,2.69,3.8,11:45,0
+FW01258,Air India,Varanasi,Chennai,10200,2.54,4.6,20:50,0
+FW01259,Air India Express,Varanasi,Chennai,9700,2.65,4.2,20:50,0
+FW01260,Akasa Air,Varanasi,Chennai,9750,2.41,4.3,12:20,0
+FW01261,Air India,Varanasi,Kolkata,6750,1.42,4.4,03:45,0
+FW01262,Akasa Air,Varanasi,Kolkata,6100,1.35,4.4,19:50,0
+FW01263,IndiGo,Varanasi,Kolkata,5900,3.94,4.3,12:45,1
+FW01264,Air India Express,Varanasi,Kolkata,5100,4.15,3.7,06:45,1
+FW01265,IndiGo,Varanasi,Kolkata,5750,1.36,3.7,23:45,0
+FW01266,SpiceJet,Varanasi,Pune,8950,2.31,4.0,08:10,0
+FW01267,Akasa Air,Varanasi,Pune,8250,2.31,4.6,15:20,0
+FW01268,Air India,Varanasi,Pune,9450,4.89,4.0,02:15,1
+FW01269,Air India,Varanasi,Pune,6450,5.29,4.1,14:15,1
+FW01270,SpiceJet,Varanasi,Pune,6500,2.34,4.2,05:00,0
+FW01271,Air India Express,Varanasi,Ahmedabad,7450,5.03,4.2,10:10,1
+FW01272,SpiceJet,Varanasi,Ahmedabad,5400,2.0,3.7,13:10,0
+FW01273,Akasa Air,Varanasi,Ahmedabad,9550,2.07,4.5,16:10,0
+FW01274,Air India Express,Varanasi,Ahmedabad,5850,2.15,3.6,11:15,0
+FW01275,Air India,Varanasi,Ahmedabad,7800,1.94,4.2,10:40,0
+FW01276,IndiGo,Varanasi,Jaipur,7350,1.6,4.2,08:10,0
+FW01277,IndiGo,Varanasi,Jaipur,7450,1.44,4.3,12:20,0
+FW01278,SpiceJet,Varanasi,Jaipur,6250,4.37,3.7,18:30,1
+FW01279,Air India Express,Varanasi,Jaipur,4850,1.44,3.6,21:45,0
+FW01280,Air India Express,Varanasi,Jaipur,5700,1.5,4.4,19:40,0
+FW01281,SpiceJet,Varanasi,Lucknow,4150,1.0,4.0,10:15,0
+FW01282,IndiGo,Varanasi,Lucknow,3250,3.85,4.0,15:00,1
+FW01283,Air India Express,Varanasi,Lucknow,3050,3.97,4.4,15:30,1
+FW01284,Akasa Air,Varanasi,Lucknow,3750,1.0,3.8,01:50,0
+FW01285,SpiceJet,Varanasi,Lucknow,3750,1.0,3.4,17:00,0
+FW01286,Air India Express,Varanasi,Kochi,8350,5.32,4.2,07:45,1
+FW01287,Air India,Varanasi,Kochi,11450,3.23,4.6,08:15,0
+FW01288,Akasa Air,Varanasi,Kochi,15400,2.85,3.8,15:20,0
+FW01289,Air India Express,Varanasi,Kochi,11900,2.95,4.2,14:20,0
+FW01290,Air India Express,Varanasi,Kochi,9000,2.81,4.0,20:50,0
+FW01291,Air India,Varanasi,Goa,7350,2.57,4.5,08:30,0
+FW01292,SpiceJet,Varanasi,Goa,7000,2.63,3.7,21:20,0
+FW01293,SpiceJet,Varanasi,Goa,7400,2.46,3.5,21:45,0
+FW01294,Air India,Varanasi,Goa,10350,2.53,4.3,11:50,0
+FW01295,Air India Express,Varanasi,Goa,8450,2.65,3.7,16:30,0
+FW01296,IndiGo,Varanasi,Guwahati,6500,1.82,4.4,01:20,0
+FW01297,Air India Express,Varanasi,Guwahati,5800,1.75,3.8,05:45,0
+FW01298,SpiceJet,Varanasi,Guwahati,7150,4.87,3.5,17:50,1
+FW01299,Air India Express,Varanasi,Guwahati,4950,1.79,4.4,00:15,0
+FW01300,Akasa Air,Varanasi,Guwahati,5750,4.46,4.0,13:45,1
+FW01301,Air India Express,Varanasi,Srinagar,10150,2.08,3.8,17:50,0
+FW01302,SpiceJet,Varanasi,Srinagar,9700,2.28,3.4,12:50,0
+FW01303,IndiGo,Varanasi,Srinagar,10750,2.28,4.2,14:45,0
+FW01304,Air India,Varanasi,Srinagar,7500,2.07,4.5,10:20,0
+FW01305,Air India Express,Varanasi,Srinagar,9650,2.4,3.9,21:40,0
+FW01306,SpiceJet,Varanasi,Indore,6700,1.5,4.0,11:20,0
+FW01307,Air India,Varanasi,Indore,6100,1.61,4.2,19:10,0
+FW01308,SpiceJet,Varanasi,Indore,5600,1.7,3.7,10:15,0
+FW01309,Akasa Air,Varanasi,Indore,6500,1.53,4.0,13:40,0
+FW01310,Air India,Varanasi,Indore,5100,1.74,4.5,06:30,0
+FW01311,Air India,Varanasi,Nagpur,5750,1.44,3.9,20:30,0
+FW01312,Air India Express,Varanasi,Nagpur,4900,3.24,3.7,03:15,1
+FW01313,Akasa Air,Varanasi,Nagpur,3700,3.72,4.1,19:15,1
+FW01314,Air India,Varanasi,Nagpur,5900,1.38,4.6,14:10,0
+FW01315,SpiceJet,Varanasi,Nagpur,5750,3.52,3.9,11:15,1
+FW01316,Akasa Air,Varanasi,Bhubaneswar,5850,1.38,3.9,17:30,0
+FW01317,Air India Express,Varanasi,Bhubaneswar,6650,1.38,3.6,03:10,0
+FW01318,Akasa Air,Varanasi,Bhubaneswar,4750,1.48,4.0,15:10,0
+FW01319,Air India,Varanasi,Bhubaneswar,5750,5.5,4.0,10:20,2
+FW01320,Air India,Varanasi,Bhubaneswar,5550,4.48,4.4,02:20,1
+FW01321,IndiGo,Varanasi,Coimbatore,13250,2.65,4.5,08:00,0
+FW01322,Akasa Air,Varanasi,Coimbatore,11650,2.86,4.5,03:00,0
+FW01323,Akasa Air,Varanasi,Coimbatore,12700,2.8,4.1,02:40,0
+FW01324,Air India Express,Varanasi,Coimbatore,11200,2.99,4.4,02:40,0
+FW01325,IndiGo,Varanasi,Coimbatore,8200,3.02,4.5,13:45,0
+FW01326,Air India,Varanasi,Chandigarh,6450,4.87,4.0,23:40,1
+FW01327,Akasa Air,Varanasi,Chandigarh,7800,1.8,4.5,19:00,0
+FW01328,IndiGo,Varanasi,Chandigarh,6150,1.73,4.2,17:30,0
+FW01329,Air India Express,Varanasi,Chandigarh,6400,4.6,4.2,23:00,1
+FW01330,SpiceJet,Varanasi,Chandigarh,4600,1.61,3.5,12:30,0
+FW01331,Air India,Srinagar,Delhi,7300,1.44,3.9,04:45,0
+FW01332,Air India,Srinagar,Delhi,5400,1.43,4.3,11:20,0
+FW01333,Akasa Air,Srinagar,Delhi,5950,4.57,4.5,15:00,1
+FW01334,Air India,Srinagar,Delhi,6650,1.43,4.3,13:10,0
+FW01335,Air India,Srinagar,Delhi,5950,1.48,4.6,23:15,0
+FW01336,Air India,Srinagar,Mumbai,10550,2.77,4.3,19:30,0
+FW01337,Air India Express,Srinagar,Mumbai,10700,5.2,4.3,06:20,1
+FW01338,IndiGo,Srinagar,Mumbai,10500,2.88,4.4,13:15,0
+FW01339,IndiGo,Srinagar,Mumbai,10000,5.49,4.0,01:15,1
+FW01340,Akasa Air,Srinagar,Mumbai,12550,4.86,3.8,11:45,1
+FW01341,Air India Express,Srinagar,Bengaluru,12800,6.73,4.3,17:30,1
+FW01342,Akasa Air,Srinagar,Bengaluru,10700,4.08,4.0,04:00,0
+FW01343,SpiceJet,Srinagar,Bengaluru,15250,3.81,3.9,19:00,0
+FW01344,Akasa Air,Srinagar,Bengaluru,17650,6.86,4.3,02:45,1
+FW01345,Akasa Air,Srinagar,Bengaluru,9600,4.07,4.4,10:40,0
+FW01346,Air India,Srinagar,Hyderabad,12500,3.08,4.3,11:50,0
+FW01347,IndiGo,Srinagar,Hyderabad,9550,3.39,4.1,13:40,0
+FW01348,SpiceJet,Srinagar,Hyderabad,15800,3.03,4.2,16:10,0
+FW01349,Air India Express,Srinagar,Hyderabad,14950,3.24,3.7,14:50,0
+FW01350,Air India,Srinagar,Hyderabad,9350,5.03,3.9,14:40,1
+FW01351,IndiGo,Srinagar,Chennai,10500,3.89,4.1,11:15,0
+FW01352,IndiGo,Srinagar,Chennai,12450,4.06,3.9,10:20,0
+FW01353,Air India,Srinagar,Chennai,14050,3.5,3.9,21:40,0
+FW01354,Akasa Air,Srinagar,Chennai,18050,3.51,4.6,20:50,0
+FW01355,SpiceJet,Srinagar,Chennai,11800,3.69,3.7,21:00,0
+FW01356,IndiGo,Srinagar,Kolkata,11050,2.82,4.1,16:20,0
+FW01357,SpiceJet,Srinagar,Kolkata,11000,4.9,3.5,20:20,1
+FW01358,Akasa Air,Srinagar,Kolkata,16050,3.03,4.2,08:00,0
+FW01359,IndiGo,Srinagar,Kolkata,9100,4.76,4.5,16:00,1
+FW01360,IndiGo,Srinagar,Kolkata,12950,2.94,4.5,10:30,0
+FW01361,SpiceJet,Srinagar,Pune,11500,2.95,3.8,10:45,0
+FW01362,IndiGo,Srinagar,Pune,12300,5.6,4.5,08:30,1
+FW01363,Air India Express,Srinagar,Pune,12050,3.15,3.9,09:50,0
+FW01364,IndiGo,Srinagar,Pune,7500,5.34,3.9,18:15,1
+FW01365,Air India,Srinagar,Pune,9950,5.36,4.4,21:45,1
+FW01366,Air India Express,Srinagar,Ahmedabad,7300,2.28,3.7,17:10,0
+FW01367,Air India,Srinagar,Ahmedabad,10050,4.04,4.5,00:30,1
+FW01368,IndiGo,Srinagar,Ahmedabad,7700,4.24,4.3,11:10,1
+FW01369,Air India Express,Srinagar,Ahmedabad,8850,2.21,3.8,01:15,0
+FW01370,Air India Express,Srinagar,Ahmedabad,8200,2.38,3.9,21:00,0
+FW01371,Air India Express,Srinagar,Jaipur,5500,1.69,3.7,15:10,0
+FW01372,Akasa Air,Srinagar,Jaipur,6650,1.64,3.8,19:40,0
+FW01373,Akasa Air,Srinagar,Jaipur,5250,4.84,4.0,23:45,1
+FW01374,Air India Express,Srinagar,Jaipur,7450,1.73,4.0,12:50,0
+FW01375,SpiceJet,Srinagar,Jaipur,7350,1.74,3.9,06:30,0
+FW01376,IndiGo,Srinagar,Lucknow,8400,1.83,4.4,19:10,0
+FW01377,SpiceJet,Srinagar,Lucknow,5700,4.92,3.4,17:50,1
+FW01378,Akasa Air,Srinagar,Lucknow,5250,1.81,3.9,11:30,0
+FW01379,Air India Express,Srinagar,Lucknow,9150,1.93,4.3,19:00,0
+FW01380,IndiGo,Srinagar,Lucknow,5400,1.86,3.8,16:30,0
+FW01381,Akasa Air,Srinagar,Kochi,20450,4.04,4.4,21:20,0
+FW01382,SpiceJet,Srinagar,Kochi,18800,4.4,4.2,16:40,0
+FW01383,Akasa Air,Srinagar,Kochi,11850,4.43,4.0,13:20,0
+FW01384,IndiGo,Srinagar,Kochi,17650,8.13,3.8,22:20,2
+FW01385,IndiGo,Srinagar,Kochi,20750,6.97,4.5,18:20,1
+FW01386,Air India Express,Srinagar,Goa,10350,5.32,4.1,02:30,1
+FW01387,IndiGo,Srinagar,Goa,15150,5.27,3.8,04:15,1
+FW01388,Air India Express,Srinagar,Goa,13000,3.46,4.3,05:15,0
+FW01389,SpiceJet,Srinagar,Goa,11600,3.51,4.2,19:40,0
+FW01390,Akasa Air,Srinagar,Goa,12800,3.35,4.0,16:50,0
+FW01391,Akasa Air,Srinagar,Guwahati,10600,4.91,3.9,02:15,1
+FW01392,Air India,Srinagar,Guwahati,11050,2.8,4.2,02:45,0
+FW01393,IndiGo,Srinagar,Guwahati,9600,5.29,3.7,06:45,1
+FW01394,Akasa Air,Srinagar,Guwahati,9600,2.87,4.5,08:30,0
+FW01395,Air India,Srinagar,Guwahati,9300,7.25,4.7,10:45,2
+FW01396,IndiGo,Srinagar,Varanasi,7250,4.03,4.4,03:50,1
+FW01397,Akasa Air,Srinagar,Varanasi,6650,2.38,4.2,15:40,0
+FW01398,Air India Express,Srinagar,Varanasi,8700,2.34,3.7,02:30,0
+FW01399,SpiceJet,Srinagar,Varanasi,7250,4.68,4.2,07:15,1
+FW01400,SpiceJet,Srinagar,Varanasi,9650,5.06,4.1,16:00,1
+FW01401,SpiceJet,Srinagar,Indore,9800,5.01,4.1,15:15,1
+FW01402,SpiceJet,Srinagar,Indore,8450,2.2,3.7,04:50,0
+FW01403,IndiGo,Srinagar,Indore,7350,2.38,4.3,17:10,0
+FW01404,Akasa Air,Srinagar,Indore,5950,5.2,4.1,13:15,1
+FW01405,IndiGo,Srinagar,Indore,7500,2.29,3.7,13:40,0
+FW01406,Air India,Srinagar,Nagpur,9250,2.54,4.5,12:20,0
+FW01407,Air India Express,Srinagar,Nagpur,7950,2.38,3.7,08:50,0
+FW01408,SpiceJet,Srinagar,Nagpur,8800,8.87,3.4,08:30,2
+FW01409,Akasa Air,Srinagar,Nagpur,12100,4.6,4.0,17:15,1
+FW01410,Air India,Srinagar,Nagpur,12800,2.46,3.9,13:10,0
+FW01411,SpiceJet,Srinagar,Bhubaneswar,12600,5.74,4.1,09:30,1
+FW01412,IndiGo,Srinagar,Bhubaneswar,9200,6.24,4.2,21:15,1
+FW01413,Air India Express,Srinagar,Bhubaneswar,9300,3.15,4.2,12:45,0
+FW01414,IndiGo,Srinagar,Bhubaneswar,11250,6.13,3.8,09:15,1
+FW01415,IndiGo,Srinagar,Bhubaneswar,12300,2.85,3.9,23:00,0
+FW01416,Akasa Air,Srinagar,Coimbatore,15050,6.95,4.4,13:40,1
+FW01417,Akasa Air,Srinagar,Coimbatore,13900,4.34,4.5,05:50,0
+FW01418,SpiceJet,Srinagar,Coimbatore,18400,4.12,3.5,19:30,0
+FW01419,Air India,Srinagar,Coimbatore,13150,4.45,4.2,22:10,0
+FW01420,Akasa Air,Srinagar,Coimbatore,13650,6.3,4.6,04:10,1
+FW01421,Akasa Air,Srinagar,Chandigarh,5150,1.13,4.0,02:15,0
+FW01422,Air India,Srinagar,Chandigarh,3750,1.14,3.9,16:20,0
+FW01423,Air India Express,Srinagar,Chandigarh,3400,1.06,4.4,00:20,0
+FW01424,Akasa Air,Srinagar,Chandigarh,4650,1.07,4.2,12:45,0
+FW01425,Air India Express,Srinagar,Chandigarh,4400,1.07,3.6,06:45,0
+FW01426,SpiceJet,Indore,Delhi,5150,1.45,4.0,09:00,0
+FW01427,Air India Express,Indore,Delhi,4400,4.17,4.1,07:50,1
+FW01428,Akasa Air,Indore,Delhi,5000,1.5,4.4,11:40,0
+FW01429,Air India Express,Indore,Delhi,4100,1.54,3.8,05:50,0
+FW01430,IndiGo,Indore,Delhi,5500,1.4,4.4,03:45,0
+FW01431,IndiGo,Indore,Mumbai,4000,1.29,3.9,05:15,0
+FW01432,Akasa Air,Indore,Mumbai,3500,3.42,3.8,08:30,1
+FW01433,IndiGo,Indore,Mumbai,4950,1.25,3.7,09:40,0
+FW01434,Air India Express,Indore,Mumbai,5250,1.21,4.0,06:45,0
+FW01435,IndiGo,Indore,Mumbai,6000,1.22,4.0,19:20,0
+FW01436,Akasa Air,Indore,Bengaluru,9700,2.04,3.9,10:45,0
+FW01437,Air India Express,Indore,Bengaluru,6850,2.01,4.4,15:20,0
+FW01438,Akasa Air,Indore,Bengaluru,7750,2.11,3.9,03:00,0
+FW01439,Air India,Indore,Bengaluru,6700,1.93,4.5,09:10,0
+FW01440,SpiceJet,Indore,Bengaluru,5950,1.93,3.8,13:40,0
+FW01441,IndiGo,Indore,Hyderabad,6350,1.56,4.2,19:50,0
+FW01442,Air India Express,Indore,Hyderabad,5550,1.55,3.9,12:10,0
+FW01443,SpiceJet,Indore,Hyderabad,5900,1.54,3.9,05:45,0
+FW01444,Air India,Indore,Hyderabad,7200,1.51,4.0,00:30,0
+FW01445,IndiGo,Indore,Hyderabad,4400,1.49,4.2,09:20,0
+FW01446,Akasa Air,Indore,Chennai,6500,4.25,4.4,22:40,1
+FW01447,Akasa Air,Indore,Chennai,8350,2.27,4.5,07:30,0
+FW01448,Akasa Air,Indore,Chennai,8700,2.2,4.3,03:40,0
+FW01449,Air India Express,Indore,Chennai,7600,4.82,3.6,01:20,1
+FW01450,IndiGo,Indore,Chennai,6400,5.15,4.1,16:50,1
+FW01451,Akasa Air,Indore,Kolkata,9200,2.54,4.1,17:10,0
+FW01452,Akasa Air,Indore,Kolkata,8600,4.43,3.9,08:40,1
+FW01453,Air India,Indore,Kolkata,9450,4.68,4.6,15:00,1
+FW01454,Air India Express,Indore,Kolkata,9950,2.26,3.8,19:10,0
+FW01455,Air India,Indore,Kolkata,9000,2.22,4.2,22:15,0
+FW01456,Air India,Indore,Pune,4050,1.25,3.9,19:00,0
+FW01457,Air India,Indore,Pune,4850,1.27,3.9,18:40,0
+FW01458,Air India Express,Indore,Pune,4700,1.21,3.9,11:10,0
+FW01459,Akasa Air,Indore,Pune,5050,1.2,4.0,17:20,0
+FW01460,SpiceJet,Indore,Pune,4800,1.28,3.9,17:00,0
+FW01461,IndiGo,Indore,Ahmedabad,3450,1.0,4.4,14:10,0
+FW01462,Air India Express,Indore,Ahmedabad,4400,1.02,4.0,23:20,0
+FW01463,Air India Express,Indore,Ahmedabad,3750,1.0,4.0,21:45,0
+FW01464,SpiceJet,Indore,Ahmedabad,3150,3.82,3.5,15:50,1
+FW01465,Air India,Indore,Ahmedabad,3350,1.05,4.1,20:40,0
+FW01466,Akasa Air,Indore,Jaipur,3950,3.46,4.5,04:00,1
+FW01467,Air India Express,Indore,Jaipur,5350,3.48,4.3,16:20,1
+FW01468,SpiceJet,Indore,Jaipur,5050,4.75,3.7,22:40,2
+FW01469,Akasa Air,Indore,Jaipur,5350,1.18,3.9,12:10,0
+FW01470,IndiGo,Indore,Jaipur,5000,1.13,3.8,12:15,0
+FW01471,SpiceJet,Indore,Lucknow,4400,1.49,3.8,02:00,0
+FW01472,IndiGo,Indore,Lucknow,6050,1.51,3.8,01:00,0
+FW01473,SpiceJet,Indore,Lucknow,4800,1.56,3.8,16:40,0
+FW01474,IndiGo,Indore,Lucknow,5800,1.5,3.9,14:30,0
+FW01475,Akasa Air,Indore,Lucknow,5400,6.41,4.5,12:45,2
+FW01476,Air India,Indore,Kochi,11650,5.25,4.4,08:15,1
+FW01477,IndiGo,Indore,Kochi,11700,2.31,4.3,01:40,0
+FW01478,SpiceJet,Indore,Kochi,12750,2.39,3.7,21:45,0
+FW01479,IndiGo,Indore,Kochi,9000,2.29,4.1,09:40,0
+FW01480,Air India Express,Indore,Kochi,7400,2.69,4.4,22:00,0
+FW01481,SpiceJet,Indore,Goa,5950,1.7,3.6,11:20,0
+FW01482,IndiGo,Indore,Goa,6000,1.65,3.9,20:15,0
+FW01483,Akasa Air,Indore,Goa,5750,1.6,3.9,04:40,0
+FW01484,Air India Express,Indore,Goa,5750,1.63,4.4,14:20,0
+FW01485,Air India,Indore,Goa,5750,1.7,4.4,17:15,0
+FW01486,IndiGo,Indore,Guwahati,10500,2.96,4.5,12:50,0
+FW01487,Air India Express,Indore,Guwahati,7700,2.73,4.3,22:50,0
+FW01488,IndiGo,Indore,Guwahati,13200,2.88,3.7,14:20,0
+FW01489,Air India,Indore,Guwahati,12600,2.9,4.4,13:10,0
+FW01490,Akasa Air,Indore,Guwahati,7500,2.72,4.4,20:15,0
+FW01491,Air India,Indore,Varanasi,5800,3.89,4.2,11:00,1
+FW01492,SpiceJet,Indore,Varanasi,4700,4.8,4.1,00:45,1
+FW01493,Air India Express,Indore,Varanasi,4450,4.43,4.0,14:30,1
+FW01494,Air India Express,Indore,Varanasi,5550,4.66,4.1,23:00,1
+FW01495,SpiceJet,Indore,Varanasi,4800,4.38,3.8,08:00,1
+FW01496,Air India Express,Indore,Srinagar,8500,2.21,3.6,22:40,0
+FW01497,Akasa Air,Indore,Srinagar,9650,2.39,4.3,12:30,0
+FW01498,Air India,Indore,Srinagar,7000,4.13,4.6,07:40,1
+FW01499,SpiceJet,Indore,Srinagar,7750,2.48,4.1,09:15,0
+FW01500,Akasa Air,Indore,Srinagar,8600,2.21,4.5,04:10,0
+FW01501,Akasa Air,Indore,Nagpur,3700,3.41,4.1,03:20,1
+FW01502,SpiceJet,Indore,Nagpur,4300,2.81,3.7,14:00,1
+FW01503,Air India,Indore,Nagpur,4800,1.09,4.0,18:30,0
+FW01504,IndiGo,Indore,Nagpur,4150,1.11,4.4,05:00,0
+FW01505,Air India Express,Indore,Nagpur,4100,1.05,4.0,09:45,0
+FW01506,SpiceJet,Indore,Bhubaneswar,5750,4.43,3.7,10:30,1
+FW01507,Air India Express,Indore,Bhubaneswar,7500,4.82,4.4,23:00,1
+FW01508,SpiceJet,Indore,Bhubaneswar,6700,5.53,4.1,04:10,2
+FW01509,Air India Express,Indore,Bhubaneswar,9700,1.93,4.1,20:45,0
+FW01510,Air India Express,Indore,Bhubaneswar,6200,2.05,3.9,13:50,0
+FW01511,Air India,Indore,Coimbatore,10350,2.22,4.6,16:15,0
+FW01512,Akasa Air,Indore,Coimbatore,8000,4.41,4.6,03:45,1
+FW01513,Akasa Air,Indore,Coimbatore,6500,4.26,4.0,15:00,1
+FW01514,Akasa Air,Indore,Coimbatore,6650,4.63,3.8,12:45,1
+FW01515,Air India Express,Indore,Coimbatore,11650,2.25,3.8,01:00,0
+FW01516,IndiGo,Indore,Chandigarh,7100,4.82,4.5,21:40,1
+FW01517,Air India,Indore,Chandigarh,5950,3.69,4.7,16:10,1
+FW01518,Air India Express,Indore,Chandigarh,6000,1.87,3.6,12:45,0
+FW01519,Air India Express,Indore,Chandigarh,5200,3.68,3.6,11:30,1
+FW01520,Air India Express,Indore,Chandigarh,7000,1.76,4.0,04:30,0
+FW01521,Akasa Air,Nagpur,Delhi,7650,1.75,4.0,04:00,0
+FW01522,IndiGo,Nagpur,Delhi,6850,1.86,3.8,07:10,0
+FW01523,Air India Express,Nagpur,Delhi,7000,3.46,4.1,02:10,1
+FW01524,Akasa Air,Nagpur,Delhi,6000,3.55,4.6,16:15,1
+FW01525,Akasa Air,Nagpur,Delhi,8150,1.75,4.3,06:00,0
+FW01526,SpiceJet,Nagpur,Mumbai,6950,1.48,3.7,12:50,0
+FW01527,SpiceJet,Nagpur,Mumbai,6350,1.57,3.4,22:45,0
+FW01528,SpiceJet,Nagpur,Mumbai,4550,1.46,3.4,23:20,0
+FW01529,Air India Express,Nagpur,Mumbai,5300,1.47,3.8,01:45,0
+FW01530,Air India,Nagpur,Mumbai,4900,1.57,4.2,03:00,0
+FW01531,Air India,Nagpur,Bengaluru,5450,1.75,4.5,02:15,0
+FW01532,Akasa Air,Nagpur,Bengaluru,6550,3.89,4.2,05:15,1
+FW01533,SpiceJet,Nagpur,Bengaluru,6800,1.68,3.6,15:15,0
+FW01534,SpiceJet,Nagpur,Bengaluru,6550,1.69,4.2,08:45,0
+FW01535,Air India,Nagpur,Bengaluru,6800,1.64,4.4,08:20,0
+FW01536,SpiceJet,Nagpur,Hyderabad,4700,4.07,3.8,01:30,1
+FW01537,SpiceJet,Nagpur,Hyderabad,5200,1.1,3.9,02:50,0
+FW01538,Air India,Nagpur,Hyderabad,4000,1.21,4.5,06:10,0
+FW01539,SpiceJet,Nagpur,Hyderabad,4500,3.35,4.2,21:30,1
+FW01540,Akasa Air,Nagpur,Hyderabad,3550,2.98,4.4,21:50,1
+FW01541,Air India Express,Nagpur,Chennai,7050,4.02,3.8,11:20,1
+FW01542,SpiceJet,Nagpur,Chennai,6850,1.75,3.6,03:40,0
+FW01543,SpiceJet,Nagpur,Chennai,7000,3.61,3.5,01:00,1
+FW01544,IndiGo,Nagpur,Chennai,7350,1.92,4.1,18:10,0
+FW01545,Akasa Air,Nagpur,Chennai,5550,1.78,4.6,03:45,0
+FW01546,Air India,Nagpur,Kolkata,6100,4.03,4.0,20:30,1
+FW01547,SpiceJet,Nagpur,Kolkata,6300,1.8,4.2,04:00,0
+FW01548,SpiceJet,Nagpur,Kolkata,6450,3.76,4.0,15:00,1
+FW01549,Air India Express,Nagpur,Kolkata,7650,4.81,4.3,22:40,1
+FW01550,SpiceJet,Nagpur,Kolkata,6550,7.14,4.2,21:45,2
+FW01551,IndiGo,Nagpur,Pune,5200,1.32,3.9,22:00,0
+FW01552,SpiceJet,Nagpur,Pune,6000,1.4,3.8,08:40,0
+FW01553,Air India,Nagpur,Pune,4000,1.3,4.2,03:30,0
+FW01554,SpiceJet,Nagpur,Pune,4750,1.31,3.5,16:30,0
+FW01555,SpiceJet,Nagpur,Pune,4300,4.45,3.6,04:15,1
+FW01556,Akasa Air,Nagpur,Ahmedabad,4450,1.57,4.6,00:50,0
+FW01557,Akasa Air,Nagpur,Ahmedabad,5000,1.44,4.4,10:15,0
+FW01558,Akasa Air,Nagpur,Ahmedabad,6150,3.82,3.9,17:10,1
+FW01559,SpiceJet,Nagpur,Ahmedabad,6600,1.54,4.0,05:45,0
+FW01560,Akasa Air,Nagpur,Ahmedabad,6800,1.48,3.9,15:40,0
+FW01561,Akasa Air,Nagpur,Jaipur,7100,6.17,4.1,13:15,2
+FW01562,Air India,Nagpur,Jaipur,7550,1.54,4.6,20:20,0
+FW01563,IndiGo,Nagpur,Jaipur,6050,1.63,3.8,16:45,0
+FW01564,Air India Express,Nagpur,Jaipur,5450,1.58,4.2,21:00,0
+FW01565,Air India,Nagpur,Jaipur,6100,1.55,4.4,12:10,0
+FW01566,Air India,Nagpur,Lucknow,5650,1.4,4.2,17:15,0
+FW01567,Akasa Air,Nagpur,Lucknow,7250,1.5,4.0,10:50,0
+FW01568,Air India,Nagpur,Lucknow,6350,4.08,4.3,21:00,1
+FW01569,SpiceJet,Nagpur,Lucknow,5250,1.37,3.4,07:45,0
+FW01570,IndiGo,Nagpur,Lucknow,5800,3.81,3.7,11:50,1
+FW01571,IndiGo,Nagpur,Kochi,8150,5.35,3.7,22:50,1
+FW01572,Akasa Air,Nagpur,Kochi,9500,2.17,4.2,15:40,0
+FW01573,Air India,Nagpur,Kochi,8300,3.96,4.6,13:10,1
+FW01574,Air India Express,Nagpur,Kochi,7600,4.29,4.1,04:20,1
+FW01575,IndiGo,Nagpur,Kochi,9000,3.9,3.7,17:00,1
+FW01576,SpiceJet,Nagpur,Goa,8500,1.67,4.0,02:15,0
+FW01577,Air India Express,Nagpur,Goa,6600,1.75,3.8,03:50,0
+FW01578,Air India,Nagpur,Goa,7550,1.72,3.9,22:50,0
+FW01579,Akasa Air,Nagpur,Goa,7900,1.84,4.6,18:40,0
+FW01580,SpiceJet,Nagpur,Goa,5350,1.66,3.9,07:00,0
+FW01581,Air India,Nagpur,Guwahati,8100,2.31,4.6,12:00,0
+FW01582,Akasa Air,Nagpur,Guwahati,8300,7.79,4.4,07:30,2
+FW01583,Air India,Nagpur,Guwahati,10000,5.66,4.0,18:00,1
+FW01584,Air India,Nagpur,Guwahati,7600,2.53,4.2,02:00,0
+FW01585,SpiceJet,Nagpur,Guwahati,8350,2.55,4.1,20:50,0
+FW01586,Air India,Nagpur,Varanasi,4700,3.49,4.5,12:00,1
+FW01587,Akasa Air,Nagpur,Varanasi,4350,1.39,4.1,08:30,0
+FW01588,IndiGo,Nagpur,Varanasi,4800,4.37,4.5,17:15,1
+FW01589,IndiGo,Nagpur,Varanasi,6900,1.43,4.0,07:45,0
+FW01590,IndiGo,Nagpur,Varanasi,4900,1.4,4.4,10:40,0
+FW01591,Air India Express,Nagpur,Srinagar,10800,4.86,3.8,12:45,1
+FW01592,Air India Express,Nagpur,Srinagar,9050,2.6,3.9,01:15,0
+FW01593,Air India,Nagpur,Srinagar,8900,5.0,3.9,04:30,1
+FW01594,Air India,Nagpur,Srinagar,8500,2.47,4.2,10:20,0
+FW01595,Air India,Nagpur,Srinagar,7100,4.44,4.4,12:15,1
+FW01596,SpiceJet,Nagpur,Indore,4900,1.1,4.0,02:20,0
+FW01597,Air India Express,Nagpur,Indore,4550,1.01,3.8,12:15,0
+FW01598,SpiceJet,Nagpur,Indore,3500,1.07,4.0,22:45,0
+FW01599,Akasa Air,Nagpur,Indore,3300,1.09,4.5,08:10,0
+FW01600,Air India Express,Nagpur,Indore,3550,1.03,4.2,04:50,0
+FW01601,SpiceJet,Nagpur,Bhubaneswar,5250,1.56,3.4,03:00,0
+FW01602,Air India,Nagpur,Bhubaneswar,7800,1.5,4.5,11:00,0
+FW01603,Air India Express,Nagpur,Bhubaneswar,4850,4.23,3.9,08:45,1
+FW01604,SpiceJet,Nagpur,Bhubaneswar,5100,1.56,4.1,17:10,0
+FW01605,Air India,Nagpur,Bhubaneswar,5750,1.48,4.7,23:20,0
+FW01606,Air India,Nagpur,Coimbatore,7450,2.05,4.0,07:10,0
+FW01607,Air India,Nagpur,Coimbatore,10000,2.01,4.4,01:00,0
+FW01608,SpiceJet,Nagpur,Coimbatore,9250,2.1,3.4,06:30,0
+FW01609,SpiceJet,Nagpur,Coimbatore,10050,2.11,3.7,06:15,0
+FW01610,IndiGo,Nagpur,Coimbatore,10250,1.96,4.1,17:20,0
+FW01611,IndiGo,Nagpur,Chandigarh,7700,2.0,4.3,13:00,0
+FW01612,IndiGo,Nagpur,Chandigarh,7700,2.01,4.2,04:15,0
+FW01613,Akasa Air,Nagpur,Chandigarh,8650,2.12,4.1,16:00,0
+FW01614,IndiGo,Nagpur,Chandigarh,5850,4.55,4.4,16:10,1
+FW01615,Akasa Air,Nagpur,Chandigarh,6900,4.15,4.3,21:10,1
+FW01616,IndiGo,Bhubaneswar,Delhi,8550,7.6,4.2,00:20,2
+FW01617,Air India Express,Bhubaneswar,Delhi,6950,2.27,4.1,13:45,0
+FW01618,IndiGo,Bhubaneswar,Delhi,7950,2.12,4.3,23:10,0
+FW01619,Air India,Bhubaneswar,Delhi,6700,2.18,3.9,12:45,0
+FW01620,Air India Express,Bhubaneswar,Delhi,6900,4.96,4.4,01:10,1
+FW01621,IndiGo,Bhubaneswar,Mumbai,8800,2.51,4.0,13:30,0
+FW01622,Akasa Air,Bhubaneswar,Mumbai,9500,4.32,4.2,20:45,1
+FW01623,IndiGo,Bhubaneswar,Mumbai,10350,2.21,4.5,12:00,0
+FW01624,IndiGo,Bhubaneswar,Mumbai,11000,2.43,3.9,12:30,0
+FW01625,Akasa Air,Bhubaneswar,Mumbai,9050,2.39,4.3,02:15,0
+FW01626,Akasa Air,Bhubaneswar,Bengaluru,10850,2.29,3.9,12:50,0
+FW01627,SpiceJet,Bhubaneswar,Bengaluru,8550,2.07,3.6,22:20,0
+FW01628,Akasa Air,Bhubaneswar,Bengaluru,9350,1.97,3.8,16:15,0
+FW01629,Akasa Air,Bhubaneswar,Bengaluru,8950,2.17,4.0,17:20,0
+FW01630,IndiGo,Bhubaneswar,Bengaluru,8750,2.25,3.9,14:50,0
+FW01631,IndiGo,Bhubaneswar,Hyderabad,5550,1.59,4.4,09:00,0
+FW01632,Air India,Bhubaneswar,Hyderabad,7700,1.63,4.2,09:40,0
+FW01633,Air India Express,Bhubaneswar,Hyderabad,8200,1.72,3.7,23:40,0
+FW01634,IndiGo,Bhubaneswar,Hyderabad,6500,1.75,4.2,23:40,0
+FW01635,Air India Express,Bhubaneswar,Hyderabad,6700,3.44,3.9,17:45,1
+FW01636,SpiceJet,Bhubaneswar,Chennai,6250,2.02,3.5,17:50,0
+FW01637,Akasa Air,Bhubaneswar,Chennai,7100,1.78,4.2,04:30,0
+FW01638,Air India Express,Bhubaneswar,Chennai,7300,1.87,3.9,07:10,0
+FW01639,SpiceJet,Bhubaneswar,Chennai,6550,2.05,4.0,14:20,0
+FW01640,SpiceJet,Bhubaneswar,Chennai,7300,1.88,3.6,13:40,0
+FW01641,Air India,Bhubaneswar,Kolkata,5100,1.02,4.1,19:50,0
+FW01642,Akasa Air,Bhubaneswar,Kolkata,4450,1.14,4.3,21:50,0
+FW01643,Air India Express,Bhubaneswar,Kolkata,4450,1.02,4.1,08:20,0
+FW01644,Air India,Bhubaneswar,Kolkata,3750,1.03,4.5,10:10,0
+FW01645,Air India,Bhubaneswar,Kolkata,3500,3.96,4.0,07:40,1
+FW01646,IndiGo,Bhubaneswar,Pune,6550,2.11,4.3,10:10,0
+FW01647,Air India Express,Bhubaneswar,Pune,9300,2.09,4.1,03:20,0
+FW01648,SpiceJet,Bhubaneswar,Pune,6750,2.37,3.7,12:20,0
+FW01649,SpiceJet,Bhubaneswar,Pune,6300,2.17,3.7,09:15,0
+FW01650,IndiGo,Bhubaneswar,Pune,9000,2.42,4.0,06:10,0
+FW01651,IndiGo,Bhubaneswar,Ahmedabad,10550,2.29,4.5,07:00,0
+FW01652,Air India Express,Bhubaneswar,Ahmedabad,10600,2.59,3.7,16:20,0
+FW01653,Air India,Bhubaneswar,Ahmedabad,9750,5.32,4.2,11:20,1
+FW01654,Air India,Bhubaneswar,Ahmedabad,7500,2.34,4.6,08:15,0
+FW01655,IndiGo,Bhubaneswar,Ahmedabad,8200,2.41,4.4,15:40,0
+FW01656,SpiceJet,Bhubaneswar,Jaipur,7200,4.68,4.0,08:15,1
+FW01657,Akasa Air,Bhubaneswar,Jaipur,11350,2.29,4.0,18:45,0
+FW01658,SpiceJet,Bhubaneswar,Jaipur,7000,4.54,4.1,22:10,1
+FW01659,IndiGo,Bhubaneswar,Jaipur,9250,7.33,4.3,04:30,2
+FW01660,Akasa Air,Bhubaneswar,Jaipur,9900,2.45,4.3,09:10,0
+FW01661,Air India Express,Bhubaneswar,Lucknow,7950,1.82,4.1,03:30,0
+FW01662,Akasa Air,Bhubaneswar,Lucknow,7450,3.37,4.0,00:10,1
+FW01663,IndiGo,Bhubaneswar,Lucknow,8700,1.76,4.4,12:10,0
+FW01664,SpiceJet,Bhubaneswar,Lucknow,5350,7.82,4.0,16:50,2
+FW01665,Air India Express,Bhubaneswar,Lucknow,7650,4.72,4.2,16:15,1
+FW01666,IndiGo,Bhubaneswar,Kochi,10850,2.62,3.7,17:50,0
+FW01667,SpiceJet,Bhubaneswar,Kochi,10850,2.8,3.5,15:50,0
+FW01668,Air India Express,Bhubaneswar,Kochi,12800,2.81,3.6,16:45,0
+FW01669,IndiGo,Bhubaneswar,Kochi,9250,5.74,4.5,19:40,1
+FW01670,SpiceJet,Bhubaneswar,Kochi,10250,4.45,3.6,10:45,1
+FW01671,IndiGo,Bhubaneswar,Goa,9450,2.58,4.2,19:10,0
+FW01672,Air India,Bhubaneswar,Goa,9100,2.33,3.9,16:40,0
+FW01673,SpiceJet,Bhubaneswar,Goa,10250,2.45,3.7,18:15,0
+FW01674,Akasa Air,Bhubaneswar,Goa,10950,2.46,3.8,02:40,0
+FW01675,Air India Express,Bhubaneswar,Goa,9000,5.3,4.2,07:00,1
+FW01676,IndiGo,Bhubaneswar,Guwahati,7850,1.64,3.7,05:45,0
+FW01677,IndiGo,Bhubaneswar,Guwahati,8150,1.69,3.8,12:50,0
+FW01678,IndiGo,Bhubaneswar,Guwahati,6950,1.71,4.1,12:50,0
+FW01679,SpiceJet,Bhubaneswar,Guwahati,7650,1.75,3.4,07:10,0
+FW01680,Air India,Bhubaneswar,Guwahati,7500,1.87,4.3,12:45,0
+FW01681,Air India,Bhubaneswar,Varanasi,3800,6.78,4.7,17:50,2
+FW01682,Akasa Air,Bhubaneswar,Varanasi,5250,1.55,3.9,10:10,0
+FW01683,SpiceJet,Bhubaneswar,Varanasi,6850,1.45,4.2,11:15,0
+FW01684,IndiGo,Bhubaneswar,Varanasi,6250,3.88,3.9,03:00,1
+FW01685,Air India Express,Bhubaneswar,Varanasi,4550,5.54,3.7,11:00,2
+FW01686,Air India,Bhubaneswar,Srinagar,12000,2.9,4.0,19:20,0
+FW01687,IndiGo,Bhubaneswar,Srinagar,11800,3.14,3.7,04:40,0
+FW01688,Akasa Air,Bhubaneswar,Srinagar,11600,5.93,4.6,03:45,1
+FW01689,Air India,Bhubaneswar,Srinagar,9850,3.39,4.5,17:20,0
+FW01690,Air India Express,Bhubaneswar,Srinagar,13550,2.89,3.6,07:45,0
+FW01691,Air India Express,Bhubaneswar,Indore,7850,1.87,3.6,19:45,0
+FW01692,Air India Express,Bhubaneswar,Indore,5750,4.37,4.3,22:20,1
+FW01693,Akasa Air,Bhubaneswar,Indore,9600,5.01,3.8,21:10,1
+FW01694,Air India,Bhubaneswar,Indore,8150,4.84,4.6,23:15,1
+FW01695,IndiGo,Bhubaneswar,Indore,7000,2.05,4.3,07:15,0
+FW01696,IndiGo,Bhubaneswar,Nagpur,6050,1.57,4.4,16:15,0
+FW01697,Air India Express,Bhubaneswar,Nagpur,5500,1.63,3.6,20:15,0
+FW01698,Akasa Air,Bhubaneswar,Nagpur,4650,4.36,4.0,08:20,1
+FW01699,Akasa Air,Bhubaneswar,Nagpur,6400,1.62,4.5,23:45,0
+FW01700,Air India Express,Bhubaneswar,Nagpur,7700,1.42,3.9,22:40,0
+FW01701,Akasa Air,Bhubaneswar,Coimbatore,9350,4.76,3.9,11:45,1
+FW01702,SpiceJet,Bhubaneswar,Coimbatore,7250,2.51,3.4,20:00,0
+FW01703,Air India Express,Bhubaneswar,Coimbatore,10450,2.66,3.6,07:40,0
+FW01704,Air India,Bhubaneswar,Coimbatore,8150,4.36,4.1,06:30,1
+FW01705,IndiGo,Bhubaneswar,Coimbatore,8500,2.41,4.5,12:15,0
+FW01706,IndiGo,Bhubaneswar,Chandigarh,9600,2.47,4.0,17:30,0
+FW01707,IndiGo,Bhubaneswar,Chandigarh,12250,2.73,4.3,21:50,0
+FW01708,Air India Express,Bhubaneswar,Chandigarh,7500,4.86,4.2,17:15,1
+FW01709,SpiceJet,Bhubaneswar,Chandigarh,11650,2.46,3.8,19:00,0
+FW01710,Air India,Bhubaneswar,Chandigarh,9600,2.8,4.1,20:00,0
+FW01711,SpiceJet,Coimbatore,Delhi,15500,3.43,3.5,13:00,0
+FW01712,Air India,Coimbatore,Delhi,13300,3.16,4.3,15:20,0
+FW01713,Air India Express,Coimbatore,Delhi,12700,6.45,4.1,07:40,1
+FW01714,Air India,Coimbatore,Delhi,12350,3.28,4.2,11:15,0
+FW01715,SpiceJet,Coimbatore,Delhi,11250,8.94,3.8,03:40,2
+FW01716,SpiceJet,Coimbatore,Mumbai,8100,4.45,3.4,09:15,1
+FW01717,Akasa Air,Coimbatore,Mumbai,7450,1.99,4.4,11:00,0
+FW01718,Akasa Air,Coimbatore,Mumbai,6450,1.97,4.5,18:00,0
+FW01719,Air India,Coimbatore,Mumbai,7300,5.0,4.5,23:00,1
+FW01720,IndiGo,Coimbatore,Mumbai,6850,1.92,4.4,22:15,0
+FW01721,Akasa Air,Coimbatore,Bengaluru,3350,1.0,4.3,18:10,0
+FW01722,Air India,Coimbatore,Bengaluru,3300,5.84,4.3,16:00,2
+FW01723,Air India,Coimbatore,Bengaluru,3000,1.0,4.5,20:45,0
+FW01724,Air India,Coimbatore,Bengaluru,3450,3.3,4.4,20:10,1
+FW01725,Air India,Coimbatore,Bengaluru,3200,1.0,4.2,03:00,0
+FW01726,Akasa Air,Coimbatore,Hyderabad,6950,1.48,4.4,10:15,0
+FW01727,IndiGo,Coimbatore,Hyderabad,6000,1.46,4.1,20:15,0
+FW01728,Akasa Air,Coimbatore,Hyderabad,6550,1.57,4.2,23:40,0
+FW01729,Akasa Air,Coimbatore,Hyderabad,6250,1.42,4.2,13:00,0
+FW01730,IndiGo,Coimbatore,Hyderabad,5300,1.53,4.4,10:20,0
+FW01731,SpiceJet,Coimbatore,Chennai,3950,1.12,4.2,16:50,0
+FW01732,Akasa Air,Coimbatore,Chennai,5150,1.14,4.0,11:50,0
+FW01733,Air India Express,Coimbatore,Chennai,4350,1.13,4.3,18:40,0
+FW01734,Air India Express,Coimbatore,Chennai,4800,1.13,4.2,14:15,0
+FW01735,IndiGo,Coimbatore,Chennai,5050,1.13,4.4,16:30,0
+FW01736,IndiGo,Coimbatore,Kolkata,12550,2.83,3.7,01:45,0
+FW01737,SpiceJet,Coimbatore,Kolkata,14100,5.16,4.2,12:20,1
+FW01738,Air India,Coimbatore,Kolkata,8250,5.84,4.6,07:10,1
+FW01739,SpiceJet,Coimbatore,Kolkata,10450,5.49,4.0,01:40,1
+FW01740,Air India Express,Coimbatore,Kolkata,11850,3.27,4.3,08:45,0
+FW01741,SpiceJet,Coimbatore,Pune,6600,1.81,3.5,03:50,0
+FW01742,IndiGo,Coimbatore,Pune,6300,1.82,4.5,09:10,0
+FW01743,SpiceJet,Coimbatore,Pune,6450,4.62,4.2,05:15,1
+FW01744,Akasa Air,Coimbatore,Pune,8250,4.71,4.5,07:30,1
+FW01745,SpiceJet,Coimbatore,Pune,7300,1.73,4.2,18:30,0
+FW01746,Akasa Air,Coimbatore,Ahmedabad,9950,2.34,4.2,17:00,0
+FW01747,Air India,Coimbatore,Ahmedabad,11650,2.5,4.7,03:00,0
+FW01748,IndiGo,Coimbatore,Ahmedabad,11450,2.7,4.3,08:10,0
+FW01749,IndiGo,Coimbatore,Ahmedabad,11900,5.25,3.7,17:40,1
+FW01750,Air India,Coimbatore,Ahmedabad,9550,2.59,4.4,01:20,0
+FW01751,Air India Express,Coimbatore,Jaipur,9550,3.06,4.4,13:45,0
+FW01752,SpiceJet,Coimbatore,Jaipur,13400,3.12,3.5,04:30,0
+FW01753,Air India,Coimbatore,Jaipur,11850,3.17,4.1,18:45,0
+FW01754,Akasa Air,Coimbatore,Jaipur,9250,2.86,4.2,09:10,0
+FW01755,Air India Express,Coimbatore,Jaipur,11550,3.04,3.6,06:50,0
+FW01756,Air India Express,Coimbatore,Lucknow,10250,2.84,3.6,12:50,0
+FW01757,Akasa Air,Coimbatore,Lucknow,12700,5.69,4.0,11:45,1
+FW01758,SpiceJet,Coimbatore,Lucknow,13750,2.81,3.7,05:10,0
+FW01759,Akasa Air,Coimbatore,Lucknow,12600,2.8,4.5,07:20,0
+FW01760,IndiGo,Coimbatore,Lucknow,11450,2.97,3.8,15:15,0
+FW01761,IndiGo,Coimbatore,Kochi,2450,1.0,3.7,08:20,0
+FW01762,IndiGo,Coimbatore,Kochi,2550,4.64,4.2,05:10,2
+FW01763,Air India Express,Coimbatore,Kochi,3350,1.0,3.7,12:00,0
+FW01764,Akasa Air,Coimbatore,Kochi,2800,1.0,3.9,07:40,0
+FW01765,SpiceJet,Coimbatore,Kochi,2400,1.0,3.7,04:00,0
+FW01766,Air India Express,Coimbatore,Goa,4550,1.34,3.6,11:10,0
+FW01767,Air India,Coimbatore,Goa,4500,1.3,4.2,22:00,0
+FW01768,Akasa Air,Coimbatore,Goa,5300,1.44,4.6,14:45,0
+FW01769,Air India Express,Coimbatore,Goa,7000,1.43,3.6,08:30,0
+FW01770,Air India Express,Coimbatore,Goa,5100,3.79,3.8,20:00,1
+FW01771,Air India,Coimbatore,Guwahati,16200,3.57,4.5,20:15,0
+FW01772,Akasa Air,Coimbatore,Guwahati,11850,3.53,4.5,16:30,0
+FW01773,IndiGo,Coimbatore,Guwahati,13450,3.71,4.2,18:10,0
+FW01774,Air India,Coimbatore,Guwahati,10350,6.32,4.1,09:15,1
+FW01775,Air India Express,Coimbatore,Guwahati,15100,3.5,4.2,12:30,0
+FW01776,SpiceJet,Coimbatore,Varanasi,8250,3.13,3.8,03:00,0
+FW01777,IndiGo,Coimbatore,Varanasi,12900,3.0,3.7,06:40,0
+FW01778,Air India Express,Coimbatore,Varanasi,10750,2.66,3.9,09:40,0
+FW01779,SpiceJet,Coimbatore,Varanasi,7150,5.34,3.5,00:10,1
+FW01780,IndiGo,Coimbatore,Varanasi,11400,5.73,4.4,11:40,1
+FW01781,Air India,Coimbatore,Srinagar,16050,3.96,4.4,01:30,0
+FW01782,IndiGo,Coimbatore,Srinagar,12750,6.31,4.2,22:30,1
+FW01783,Air India Express,Coimbatore,Srinagar,13400,7.08,4.1,05:40,1
+FW01784,Akasa Air,Coimbatore,Srinagar,16500,5.81,4.6,16:50,1
+FW01785,IndiGo,Coimbatore,Srinagar,20200,4.31,4.1,03:40,0
+FW01786,Akasa Air,Coimbatore,Indore,9250,4.67,4.6,03:15,1
+FW01787,Air India Express,Coimbatore,Indore,8850,4.97,4.4,19:30,1
+FW01788,Air India,Coimbatore,Indore,6950,2.41,4.0,01:15,0
+FW01789,SpiceJet,Coimbatore,Indore,10250,2.26,4.0,19:40,0
+FW01790,IndiGo,Coimbatore,Indore,10900,4.02,3.8,13:00,1
+FW01791,Akasa Air,Coimbatore,Nagpur,6450,2.17,4.6,17:50,0
+FW01792,SpiceJet,Coimbatore,Nagpur,7500,1.98,3.4,15:15,0
+FW01793,Akasa Air,Coimbatore,Nagpur,10000,1.96,4.1,17:10,0
+FW01794,Akasa Air,Coimbatore,Nagpur,7850,2.14,4.2,06:15,0
+FW01795,IndiGo,Coimbatore,Nagpur,10200,5.04,4.0,19:20,1
+FW01796,Akasa Air,Coimbatore,Bhubaneswar,10300,2.52,4.4,23:30,0
+FW01797,SpiceJet,Coimbatore,Bhubaneswar,7150,4.93,3.8,17:40,1
+FW01798,SpiceJet,Coimbatore,Bhubaneswar,12250,2.59,4.0,11:10,0
+FW01799,Air India Express,Coimbatore,Bhubaneswar,8050,2.27,4.1,05:40,0
+FW01800,SpiceJet,Coimbatore,Bhubaneswar,8350,4.65,3.7,08:10,1
+FW01801,Akasa Air,Coimbatore,Chandigarh,11150,6.38,3.8,00:15,1
+FW01802,Air India Express,Coimbatore,Chandigarh,12950,3.91,3.6,13:50,0
+FW01803,Akasa Air,Coimbatore,Chandigarh,13400,3.77,4.1,21:20,0
+FW01804,Air India Express,Coimbatore,Chandigarh,13150,3.51,3.8,10:45,0
+FW01805,Air India Express,Coimbatore,Chandigarh,13600,3.61,3.6,15:30,0
+FW01806,Air India,Chandigarh,Delhi,3300,4.06,4.5,01:45,1
+FW01807,IndiGo,Chandigarh,Delhi,3950,1.0,3.8,09:50,0
+FW01808,Akasa Air,Chandigarh,Delhi,2650,1.0,4.0,10:45,0
+FW01809,Air India Express,Chandigarh,Delhi,3250,3.32,4.4,12:15,1
+FW01810,IndiGo,Chandigarh,Delhi,3750,1.0,4.5,01:15,0
+FW01811,Akasa Air,Chandigarh,Mumbai,10800,2.44,4.0,15:20,0
+FW01812,IndiGo,Chandigarh,Mumbai,8750,5.31,4.3,20:40,1
+FW01813,SpiceJet,Chandigarh,Mumbai,10000,2.25,3.8,07:40,0
+FW01814,Akasa Air,Chandigarh,Mumbai,8650,2.34,4.2,17:45,0
+FW01815,SpiceJet,Chandigarh,Mumbai,9950,2.55,3.9,14:00,0
+FW01816,Air India,Chandigarh,Bengaluru,11050,3.06,4.5,14:10,0
+FW01817,IndiGo,Chandigarh,Bengaluru,10900,3.02,3.7,11:00,0
+FW01818,IndiGo,Chandigarh,Bengaluru,12250,2.97,3.7,12:00,0
+FW01819,SpiceJet,Chandigarh,Bengaluru,11400,2.94,4.0,20:45,0
+FW01820,SpiceJet,Chandigarh,Bengaluru,13900,3.26,4.2,06:20,0
+FW01821,IndiGo,Chandigarh,Hyderabad,7400,5.34,4.5,22:10,1
+FW01822,Air India Express,Chandigarh,Hyderabad,8300,5.14,3.9,10:50,1
+FW01823,Akasa Air,Chandigarh,Hyderabad,9500,5.26,4.6,08:10,1
+FW01824,Air India Express,Chandigarh,Hyderabad,11650,5.93,3.9,01:40,1
+FW01825,Air India Express,Chandigarh,Hyderabad,12900,2.8,4.2,12:10,0
+FW01826,SpiceJet,Chandigarh,Chennai,9800,5.65,3.8,19:10,1
+FW01827,IndiGo,Chandigarh,Chennai,13450,3.56,4.2,14:45,0
+FW01828,Air India Express,Chandigarh,Chennai,14650,5.99,3.9,01:15,1
+FW01829,Air India Express,Chandigarh,Chennai,12450,7.07,3.6,22:15,2
+FW01830,IndiGo,Chandigarh,Chennai,12350,3.45,3.7,19:40,0
+FW01831,SpiceJet,Chandigarh,Kolkata,9750,2.41,3.4,18:50,0
+FW01832,SpiceJet,Chandigarh,Kolkata,9600,2.46,3.5,14:20,0
+FW01833,SpiceJet,Chandigarh,Kolkata,6900,4.71,3.9,15:15,1
+FW01834,Akasa Air,Chandigarh,Kolkata,12800,2.58,4.2,16:00,0
+FW01835,Akasa Air,Chandigarh,Kolkata,10050,2.34,4.1,20:00,0
+FW01836,Air India Express,Chandigarh,Pune,10000,2.34,3.8,05:50,0
+FW01837,Air India Express,Chandigarh,Pune,8950,5.45,3.8,19:10,1
+FW01838,Akasa Air,Chandigarh,Pune,9600,2.29,4.2,20:30,0
+FW01839,Air India,Chandigarh,Pune,11000,2.23,4.7,19:30,0
+FW01840,Air India,Chandigarh,Pune,8700,2.56,4.6,14:00,0
+FW01841,IndiGo,Chandigarh,Ahmedabad,6300,4.71,3.9,17:30,1
+FW01842,Air India,Chandigarh,Ahmedabad,7350,4.98,4.1,05:50,1
+FW01843,Air India Express,Chandigarh,Ahmedabad,7400,1.9,4.3,05:50,0
+FW01844,Air India,Chandigarh,Ahmedabad,6900,4.06,4.0,18:15,1
+FW01845,Akasa Air,Chandigarh,Ahmedabad,7750,1.99,4.4,14:50,0
+FW01846,SpiceJet,Chandigarh,Jaipur,4650,3.11,3.7,16:45,1
+FW01847,Air India,Chandigarh,Jaipur,3500,3.54,4.5,20:40,1
+FW01848,SpiceJet,Chandigarh,Jaipur,3800,1.1,3.6,07:30,0
+FW01849,Air India,Chandigarh,Jaipur,4150,3.07,4.7,13:30,1
+FW01850,SpiceJet,Chandigarh,Jaipur,5150,1.11,3.5,10:30,0
+FW01851,Akasa Air,Chandigarh,Lucknow,4450,1.28,4.2,03:00,0
+FW01852,IndiGo,Chandigarh,Lucknow,5150,1.39,3.8,04:00,0
+FW01853,SpiceJet,Chandigarh,Lucknow,5250,3.85,4.2,01:15,1
+FW01854,IndiGo,Chandigarh,Lucknow,3850,3.15,3.8,16:40,1
+FW01855,IndiGo,Chandigarh,Lucknow,4900,1.44,4.5,00:50,0
+FW01856,IndiGo,Chandigarh,Kochi,14200,9.69,3.7,13:40,2
+FW01857,IndiGo,Chandigarh,Kochi,15650,9.71,4.0,18:00,2
+FW01858,Air India,Chandigarh,Kochi,13450,3.62,4.5,00:10,0
+FW01859,Air India Express,Chandigarh,Kochi,15650,3.42,3.8,05:15,0
+FW01860,Air India Express,Chandigarh,Kochi,15250,3.75,4.2,14:50,0
+FW01861,Air India,Chandigarh,Goa,13700,2.99,4.5,15:40,0
+FW01862,Air India,Chandigarh,Goa,11550,3.19,4.1,07:45,0
+FW01863,Akasa Air,Chandigarh,Goa,9950,5.75,4.2,11:40,1
+FW01864,Air India Express,Chandigarh,Goa,11450,2.8,3.6,06:50,0
+FW01865,IndiGo,Chandigarh,Goa,9600,7.71,3.7,23:15,2
+FW01866,SpiceJet,Chandigarh,Guwahati,8700,5.55,3.5,02:30,1
+FW01867,Air India Express,Chandigarh,Guwahati,9200,2.75,3.6,09:45,0
+FW01868,IndiGo,Chandigarh,Guwahati,10100,4.93,3.7,21:00,1
+FW01869,Air India Express,Chandigarh,Guwahati,12450,2.82,3.8,21:40,0
+FW01870,Air India,Chandigarh,Guwahati,10650,2.52,4.7,00:45,0
+FW01871,Air India,Chandigarh,Varanasi,6950,4.59,3.9,03:10,1
+FW01872,IndiGo,Chandigarh,Varanasi,5600,1.77,4.0,14:15,0
+FW01873,Akasa Air,Chandigarh,Varanasi,7050,1.57,4.4,04:45,0
+FW01874,Akasa Air,Chandigarh,Varanasi,5350,1.67,4.2,10:00,0
+FW01875,SpiceJet,Chandigarh,Varanasi,7300,1.58,4.2,13:20,0
+FW01876,Air India,Chandigarh,Srinagar,3800,1.08,4.7,05:40,0
+FW01877,Akasa Air,Chandigarh,Srinagar,3700,1.1,3.8,02:45,0
+FW01878,Air India,Chandigarh,Srinagar,3350,4.18,4.5,14:50,1
+FW01879,IndiGo,Chandigarh,Srinagar,4700,1.18,4.0,03:45,0
+FW01880,Air India,Chandigarh,Srinagar,4050,1.06,4.3,15:15,0
+FW01881,IndiGo,Chandigarh,Indore,5600,3.45,4.2,02:15,1
+FW01882,Akasa Air,Chandigarh,Indore,6950,1.83,4.4,07:50,0
+FW01883,Air India Express,Chandigarh,Indore,7500,1.77,4.3,09:50,0
+FW01884,SpiceJet,Chandigarh,Indore,6300,1.76,3.5,18:00,0
+FW01885,Air India,Chandigarh,Indore,6950,1.83,4.2,17:10,0
+FW01886,Air India Express,Chandigarh,Nagpur,7050,4.38,4.0,06:40,1
+FW01887,Air India Express,Chandigarh,Nagpur,7950,2.06,3.7,16:30,0
+FW01888,Akasa Air,Chandigarh,Nagpur,6500,2.0,4.5,20:15,0
+FW01889,IndiGo,Chandigarh,Nagpur,6400,1.94,4.1,22:30,0
+FW01890,Air India,Chandigarh,Nagpur,7250,2.12,4.2,03:40,0
+FW01891,Air India,Chandigarh,Bhubaneswar,9100,4.81,4.6,10:20,1
+FW01892,SpiceJet,Chandigarh,Bhubaneswar,6950,2.59,3.9,12:45,0
+FW01893,Air India Express,Chandigarh,Bhubaneswar,13200,2.42,4.3,04:10,0
+FW01894,SpiceJet,Chandigarh,Bhubaneswar,8450,2.43,4.0,04:50,0
+FW01895,Air India Express,Chandigarh,Bhubaneswar,8300,2.49,4.2,04:40,0
+FW01896,IndiGo,Chandigarh,Coimbatore,15550,3.35,3.8,08:40,0
+FW01897,Air India Express,Chandigarh,Coimbatore,10450,3.52,4.4,05:50,0
+FW01898,SpiceJet,Chandigarh,Coimbatore,11600,5.18,3.5,10:30,1
+FW01899,SpiceJet,Chandigarh,Coimbatore,10900,3.28,3.6,23:10,0
+FW01900,IndiGo,Chandigarh,Coimbatore,9900,6.37,4.0,18:30,1
+
+
