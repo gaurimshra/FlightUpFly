@@ -1,9 +1,9 @@
-# ✈️ FlighUpFly
-### Intelligent Flight Booking Assistant Using a Utility-Based Agent
+# ✈️ Flight Up Fly
+### Intelligent Flight Search and Recommendation Assistant
 
-FlightUpFly is a Python-based intelligent flight recommendation system that helps users find the most suitable flight according to their budget, travel preferences, airline ratings, flight duration, and maximum permitted layovers.
+Flight Up Fly is a Python-based flight recommendation system that helps users find the most suitable flight according to their budget, travel preferences, airline ratings, flight duration, and maximum permitted layovers.
 
-Instead of simply displaying available flights, FlightUpFly AI evaluates different flight options, calculates a utility score for each eligible flight, and ranks them to recommend the most suitable option.
+Instead of simply displaying available flights, Flight Up Fly evaluates different flight options, calculates a utility score for each eligible flight, and ranks them to recommend the most suitable option.
 
 The project demonstrates how an **intelligent agent using a utility-based decision-making approach** can make rational decisions when multiple alternatives and competing preferences exist.
 
@@ -24,7 +24,7 @@ A flight with the lowest price might have a longer duration. Another flight migh
 
 A simple search system displays flights, but it does not necessarily identify which flight provides the best overall value for a particular user.
 
-FlightWise AI addresses this problem by using a utility-based intelligent agent to evaluate and rank flight alternatives.
+Flight Up Fly addresses this problem by using a utility-based intelligent agent to evaluate and rank flight alternatives.
 
 ## 2. Project Objectives
 
@@ -45,44 +45,40 @@ FlightWise AI addresses this problem by using a utility-based intelligent agent 
 | Streamlit | Interactive web application |
 | Pandas | Dataset loading and processing |
 | CSV | Flight dataset storage |
-| Matplotlib | Data visualization |
+| Google Gemini | Natural-language flight requests and app help |
+| Pydantic | Structured validation of AI-extracted preferences |
+| python-dotenv | Loading the Gemini API key from `.env` |
 
-The current working version does not require an external AI API, API key, or internet connection for its recommendation logic.
+Flight filtering and ranking are deterministic and run locally. Conversational search and help require a Gemini API key and an internet connection.
 
 ## 4. Project Architecture
 
 The project follows a modular architecture.
 
 ```text
-                 USER
-                   |
-                   v
-          STREAMLIT DASHBOARD
-                app.py
-                   |
-                   v
-           FLIGHT AGENT
-               agent.py
-                   |
-          +--------+--------+
-          |                 |
-          v                 v
-     FILTERING         UTILITY ENGINE
-                       utility.py
-          |                 |
-          |                 v
-          |          UTILITY SCORES
-          |                 |
-          +--------+--------+
-                   |
-                   v
-             RANKING ENGINE
-                   |
-                   v
-          BEST FLIGHT RECOMMENDATION
-                   |
-                   v
-            RESULTS DASHBOARD
+USER
+ |
+ v
+STREAMLIT APP (app.py)
+ |-- Search form -------------------------------------.
+ `-- Chat message --> nlp_agent.py + Gemini           |
+                       |                              |
+                       |-- Help request --> app.py    |
+                       `-- Flight search request -----'
+                                                      |
+                                                      v
+                                                FLIGHT AGENT
+                                                  agent.py
+                                                      |
+                                                      v
+                                                UTILITY ENGINE
+                                                  utility.py
+                                                      |
+                                                      v
+                                              RANKED FLIGHT RESULTS
+                                                      |
+                                                      v
+                                             STREAMLIT APP (app.py)
 ```
 
 ### Main Components
@@ -93,6 +89,7 @@ The project follows a modular architecture.
 - Displays available cities.
 - Collects budget and layover constraints.
 - Collects preference weights.
+- Accepts natural-language flight searches and questions through chat.
 - Displays recommendations and visualizations.
 
 **2. Decision-Making Agent — `agent.py`**
@@ -111,7 +108,17 @@ The project follows a modular architecture.
 - Applies user preference weights.
 - Calculates the final utility score.
 
-**4. Dataset — `flights.csv`**
+**4. Conversational Request Handler — `nlp_agent.py`**
+
+- Sends chat messages and the available city list to Gemini.
+- Identifies whether the user is asking for help or searching for a flight.
+- Extracts and validates route, budget, layover, departure, and preference details.
+- Preserves search filters for follow-up chat requests.
+- Leaves flight filtering and ranking to the deterministic flight agent.
+
+Conversational requests require a Gemini API key and an internet connection. The regular search form and flight ranking work locally without Gemini.
+
+**5. Dataset — `flights.csv`**
 
 Stores the flight information used by the application.
 
@@ -139,7 +146,7 @@ The dataset includes the following columns:
 
 ## 6. How the Utility-Based Agent Works
 
-FlightUpFly AI uses a utility-based decision-making model.
+Flight Up Fly uses a utility-based decision-making model.
 
 A utility-based agent evaluates different possible actions and selects the action that provides the highest utility according to its preferences.
 
@@ -259,15 +266,19 @@ This distinction allows the system to first identify acceptable flights and then
 ## 8. Project Folder Structure
 
 ```text
-FlightUpFly-AI/
+Flight Up Fly/
 │
 ├── app.py
 │
 ├── agent.py
 │
+├── nlp_agent.py
+│
 ├── utility.py
 │
 ├── flights.csv
+│
+├── test_nlp.py
 │
 ├── requirements.txt
 │
@@ -278,8 +289,10 @@ FlightUpFly-AI/
 
 - `app.py`: Streamlit dashboard and user interaction.
 - `agent.py`: Flight filtering, utility evaluation, and ranking.
+- `nlp_agent.py`: Gemini-powered conversation parsing, help responses, and validated search requests.
 - `utility.py`: Utility calculation and normalization functions.
 - `flights.csv`: Flight dataset.
+- `test_nlp.py`: Standalone manual check of natural-language request parsing; requires a Gemini API key.
 - `requirements.txt`: Python dependencies.
 - `README.md`: Project documentation.
 
@@ -306,10 +319,20 @@ Windows PowerShell:
 ### Step 4: Install dependencies
 
 ```bash
-pip install streamlit pandas matplotlib
+pip install -r requirements.txt
 ```
 
-### Step 5: Run the application
+### Step 5: Configure Gemini
+
+Create a `.env` file in the project folder with your own key:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+The `.env` file is git-ignored; do not commit or share it.
+
+### Step 6: Run the application
 
 ```bash
 streamlit run app.py
@@ -330,6 +353,8 @@ The application will open in your browser.
 - Comparison of multiple flight alternatives.
 - Rejected-flight information.
 - Visual representation of flight scores.
+- Natural-language flight search and follow-up constraint changes.
+- Conversational help for using Flight Up Fly.
 
 ## 11. Advantages
 
@@ -338,8 +363,8 @@ The application will open in your browser.
 - Separates mandatory constraints from preferences.
 - Provides explainable recommendations.
 - Uses a modular and maintainable code structure.
-- Does not depend on an external LLM or paid API.
-- Can be extended with real flight APIs and conversational interfaces.
+- Uses deterministic local filtering and ranking; Gemini only interprets chat requests and provides help.
+- Conversational features require internet access and may incur Gemini API usage charges.
 
 ## 12. Limitations
 
@@ -355,19 +380,18 @@ The application will open in your browser.
 Possible future improvements include:
 
 1. Integration with real flight-data APIs.
-2. Natural-language search using an LLM.
-3. Conversational memory for follow-up requests.
-4. More advanced departure-time scoring.
-5. Multi-city and connecting-flight optimization.
-6. Personalized preference learning.
-7. Historical price analysis and fare prediction.
-8. User accounts and saved searches.
-9. Real-time notifications for price changes.
-10. Actual flight-booking integration.
+2. Persistent conversational preferences across sessions.
+3. More advanced departure-time scoring.
+4. Multi-city and connecting-flight optimization.
+5. Personalized preference learning.
+6. Historical price analysis and fare prediction.
+7. User accounts and saved searches.
+8. Real-time notifications for price changes.
+9. Actual flight-booking integration.
 
 ## 14. Conclusion
 
-FlightUpFly AI demonstrates the application of utility-based intelligent agents in a practical decision-making problem.
+Flight Up Fly demonstrates the application of utility-based intelligent agents in a practical decision-making problem.
 
 By combining hard constraints, multiple evaluation criteria, normalized utility scores, and preference-based ranking, the system identifies flight alternatives that best match user requirements.
 
@@ -375,7 +399,7 @@ The project illustrates how intelligent agents can make rational and explainable
 
 ---
 
-**Project:** FlightUpFly AI  
+**Project:** Flight Up Fly
 **Domain:** Artificial Intelligence and Intelligent Agents  
 **Agent Type:** Utility-Based Agent  
 **Language:** Python  

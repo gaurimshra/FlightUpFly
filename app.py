@@ -2,10 +2,8 @@
 import streamlit as st
 import pandas as pd
 
-from agent import recommend_flights
 from agent import analyze_flights
-from nlp_agent import understand_request
-from agent import analyze_flights
+from nlp_agent import canonical_city, understand_request
 
 
 # -------------------------------
@@ -238,7 +236,7 @@ weights = {
 # RUN THE AI AGENT
 # --------------------------------
 
-if st.button("🔍 Find My Best Flight", use_container_width=True):
+if st.button("🔍 Find My Best Flight", width="stretch"):
 
     if sum(weights.values()) == 0:
         st.error("Please select at least one positive preference weight.")
@@ -306,7 +304,7 @@ if "analysis" in st.session_state:
                     {best['source']} → {best['destination']}
                 </p>
                 <p>
-                    ✈️ {best['duration']} hours
+                    ✈️ {best['duration']} minutes
                     &nbsp; ⭐ {best['rating']}/5
                     &nbsp; 🕒 {best['departure']}
                 </p>
@@ -369,7 +367,6 @@ if "analysis" in st.session_state:
 
         st.dataframe(
             comparison,
-            use_container_width=True,
             hide_index=True
         )
 
@@ -397,7 +394,6 @@ if "analysis" in st.session_state:
 
             st.dataframe(
                 rejected_df,
-                use_container_width=True,
                 hide_index=True
             )
 
@@ -423,7 +419,6 @@ if "analysis" in st.session_state:
 
             st.dataframe(
                 all_results,
-                use_container_width=True,
                 hide_index=True
             )
 
@@ -434,4 +429,104 @@ if "analysis" in st.session_state:
 # --------------------------------
 # CONVERSATIONAL FLIGHT SEARCH
 # --------------------------------
+
+st.divider()
+st.subheader("Conversational flight assistant")
+st.caption(
+    "Describe a flight in your own words, change a previous search, or ask how the app works."
+)
+
+st.session_state.setdefault("chat_messages", [])
+st.session_state.setdefault("chat_request", {})
+
+for message in st.session_state["chat_messages"]:
+    with st.chat_message(message["role"]):
+        st.markdown(message["content"])
+
+if prompt := st.chat_input(
+    "For example: Delhi to Mumbai under ₹8,000, morning, no layovers",
+    key="flight_chat_input",
+):
+    st.session_state["chat_messages"].append(
+        {"role": "user", "content": prompt}
+    )
+    with st.chat_message("user"):
+        st.markdown(prompt)
+
+    with st.chat_message("assistant"):
+        try:
+            with st.spinner("Understanding your request..."):
+                request = understand_request(
+                    prompt,
+                    previous_request=st.session_state["chat_request"],
+                    cities=cities,
+                )
+
+                if request.intent == "help":
+                    assistant_reply = request.reply
+                else:
+                    source = canonical_city(request.source, cities)
+                    destination = canonical_city(request.destination, cities)
+
+                    if request.source and not source:
+                        assistant_reply = (
+                            f"I couldn't find {request.source!r} in this demo's city list. "
+                            f"Available cities: {', '.join(cities)}."
+                        )
+                    elif request.destination and not destination:
+                        assistant_reply = (
+                            f"I couldn't find {request.destination!r} in this demo's city list. "
+                            f"Available cities: {', '.join(cities)}."
+                        )
+                    else:
+                        request.source = source
+                        request.destination = destination
+                        st.session_state["chat_request"] = request.model_dump(
+                            exclude={"intent", "reply"}
+                        )
+
+                        if not source or not destination:
+                            assistant_reply = request.reply or (
+                                "Which city are you flying from and where would you like to go?"
+                            )
+                        else:
+                            analysis = analyze_flights(
+                                source=source,
+                                destination=destination,
+                                budget=request.budget,
+                                max_layovers=request.max_layovers,
+                                weights=request.weights.model_dump(),
+                                preference=request.preference,
+                            )
+                            st.session_state["analysis"] = analysis
+
+                            if not analysis["total"]:
+                                assistant_reply = (
+                                    f"I couldn't find {source} to {destination} in the demo data."
+                                )
+                            elif not analysis["suitable_flights"]:
+                                assistant_reply = (
+                                    f"I found flights from {source} to {destination}, "
+                                    "but none meet your budget and layover limits. "
+                                    "Try changing either constraint."
+                                )
+                            else:
+                                best = analysis["suitable_flights"][0]
+                                assistant_reply = (
+                                    f"I found {analysis['eligible']} matching flights. "
+                                    f"Your best match is {best['airline']} at "
+                                    f"₹{best['price']:,}, departing at {best['departure']} "
+                                    f"({best['duration']} minutes, {best['layovers']} layovers). "
+                                    "The ranked results are shown above. Flight data is simulated."
+                                )
+        except RuntimeError as exc:
+            assistant_reply = str(exc)
+            st.error(assistant_reply)
+
+        st.markdown(assistant_reply)
+
+    st.session_state["chat_messages"].append(
+        {"role": "assistant", "content": assistant_reply}
+    )
+    st.rerun()
 
